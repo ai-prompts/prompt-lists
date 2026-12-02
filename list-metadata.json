@@ -4381,18 +4381,32 @@
       "basil"
     ]
   },
+  "food.meal": {
+    "title": "Meals",
+    "category": "food",
+    "description": "Complete savory meals and plated dishes from around the world, from roasts and stews to curries, noodles, and classics",
+    "total": 397,
+    "examples": [
+      "fesenjan",
+      "yangzhou fried rice",
+      "risotto alla milanese",
+      "shrimp scampi",
+      "tom yum soup",
+      "ratatouille"
+    ]
+  },
   "food.pastaShape": {
     "title": "Pasta Shapes",
     "category": "food",
     "description": "Various types of traditional and novelty pasta shapes",
     "total": 145,
     "examples": [
-      "rotini",
-      "ditalini",
-      "chifferi",
-      "angel hair",
-      "conchiglioni",
-      "fagottini"
+      "astri",
+      "foglie d'olivo",
+      "tubini",
+      "elicoidali",
+      "chiocciole",
+      "lumaconi"
     ]
   },
   "food.platingStyle": {
@@ -4401,12 +4415,12 @@
     "description": "Artistic and structural techniques for arranging and presenting food on a plate",
     "total": 104,
     "examples": [
-      "nature-inspired",
-      "bowl style",
-      "shingled",
+      "mezze style",
+      "kaiseki",
+      "charcuterie board",
+      "dim sum style",
       "landscape",
-      "mediterranean style",
-      "smorgasbord"
+      "canape style"
     ]
   },
   "food.tea": {
@@ -4415,12 +4429,12 @@
     "description": "Specific varieties of traditional, herbal, and regional teas",
     "total": 193,
     "examples": [
-      "oat straw tea",
-      "sobacha",
-      "thai tea",
-      "schisandra berry tea",
-      "sarsaparilla tea",
-      "yuja-cha"
+      "neem tea",
+      "thyme tea",
+      "yellow tea",
+      "shincha",
+      "shangri-la tea",
+      "reishi tea"
     ]
   },
   "food.vegetable": {
@@ -4429,12 +4443,12 @@
     "description": "Various vegetables, legumes, squashes, and edible plant sprouts",
     "total": 266,
     "examples": [
-      "poblano pepper",
-      "butter lettuce",
       "gourd",
-      "borage",
-      "chives",
-      "courgette"
+      "iceberg lettuce",
+      "red kuri squash",
+      "romanesco",
+      "sweet corn",
+      "rutabaga"
     ]
   },
   "geography.city": {
@@ -4443,12 +4457,12 @@
     "description": "Specific global cities listed with their respective regions and countries",
     "total": 22953,
     "examples": [
-      "Valparaíso, Valparaíso, Chile",
-      "Bilderstoeckchen, North Rhine-Westphalia, Germany",
-      "Jhelum, Punjab, Pakistan",
-      "Deoria, Uttar Pradesh, India",
-      "Olomouc, Olomoucký, Czech Republic",
-      "Zhongshu, Yunnan, China"
+      "Manaoag, Ilocos, Philippines",
+      "Dornbirn, Vorarlberg, Austria",
+      "Chengde, Hebei, China",
+      "Zafra, Extremadura, Spain",
+      "Berwick-Upon-Tweed, England, United Kingdom",
+      "Tamboril, Santiago, Dominican Republic"
     ]
   },
   "geography.country": {
@@ -4457,12 +4471,12 @@
     "description": "A diverse list of sovereign nations and countries around the world",
     "total": 199,
     "examples": [
-      "Maldives",
-      "Serbia",
-      "Pakistan",
-      "Samoa",
-      "Germany",
-      "Chile"
+      "Czechoslovakia",
+      "Afghanistan",
+      "Togo",
+      "Myanmar (Burma)",
+      "Rwanda",
+      "Burkina Faso"
     ]
   },
   "geography.ethnicGroup": {
@@ -4471,12 +4485,12 @@
     "description": "The following groups are commonly identified as \"ethnic groups\", as opposed to ethno-linguistic phyla, national groups, racial groups or similar.\n",
     "total": 1055,
     "examples": [
-      "occitans",
-      "aragonese",
-      "kanaks",
-      "bari",
-      "assiniboine",
-      "kalash"
+      "dominickers",
+      "maris",
+      "seminoles",
+      "reisende",
+      "mbaka",
+      "redbones"
     ]
   },
   "geography.language": {
@@ -4485,12 +4499,12 @@
     "description": "A list of language names (glossonyms)",
     "total": 609,
     "examples": [
-      "xiang",
-      "latin",
-      "limbu",
-      "kurmanji",
-      "kulitan",
-      "kuliak"
+      "turkmen",
+      "domari",
+      "himba",
+      "ivatan",
+      "kabardian",
+      "catalan"
     ]
   },
   "geography.nationality": {
@@ -4499,12 +4513,12 @@
     "description": "Adjectives describing nationalities and citizenships from various countries",
     "total": 206,
     "examples": [
-      "mexican",
-      "vietnamese",
-      "saudi arabian",
-      "south korean",
-      "soviet",
-      "vatican"
+      "malian",
+      "haitian",
+      "belizean",
+      "dutch",
+      "argentinian",
+      "kittitian"
     ]
   },
   "geography.territory": {
@@ -4513,12 +4527,12 @@
     "description": "Global territories, dependencies, emirates, and non-sovereign geographic regions",
     "total": 79,
     "examples": [
+      "Howland Island",
+      "French Southern Territories",
+      "Ajman",
       "Fujairah",
-      "Gibraltar",
-      "Ascension",
-      "Jarvis Island",
-      "Dhekelia",
-      "Sint Eustatius"
+      "Abu Dhabi",
+      "Greenland"
     ]
   },
   "interaction.coupleNegative": {
@@ -4527,12 +4541,12 @@
     "description": "Toxic, emotional, and negative behavioral interactions between romantic partners",
     "total": 70,
     "examples": [
-      "using sarcasm towards each other",
-      "blaming each other",
-      "feeling vulnerable with each other",
-      "treating each other as strangers",
-      "expressing disapproval towards each other",
-      "gaslighting each other"
+      "gaslighting each other",
+      "complaining to each other",
+      "muttering under their breath",
+      "feeling regretful with each other",
+      "experiencing depression with each other",
+      "using the silent treatment"
     ]
   },
   "interaction.couple": {
@@ -4541,12 +4555,12 @@
     "description": "Positive and negative relational dynamics and activities between couples",
     "total": 69,
     "examples": [
-      "building a partnership",
-      "offering support",
-      "stargazing together",
-      "holding a grudge",
-      "sharing wisdom",
-      "reading a book together"
+      "reading a book together",
+      "adoring someone",
+      "assistance",
+      "giving a warm hug",
+      "comforting each other after a long day",
+      "being intimate"
     ]
   },
   "interaction.crowd": {
@@ -4555,12 +4569,12 @@
     "description": "Collective actions, events, and emotional responses experienced by large crowds",
     "total": 64,
     "examples": [
+      "attending a march",
+      "holding a concert",
+      "raising fists in solidarity",
       "celebrating a birthday",
-      "attending a parade",
-      "gathering for a celebration",
-      "celebrating a milestone",
-      "holding a rally",
-      "observing a cultural tradition"
+      "attending a memorial service",
+      "doing the wave at a stadium"
     ]
   },
   "interaction.danceStyle": {
@@ -4569,12 +4583,12 @@
     "description": "Diverse global dance genres, traditional styles, and modern rhythmic movements",
     "total": 266,
     "examples": [
-      "tutting",
-      "roboting",
-      "modern dance",
-      "mazurka",
-      "salpuri",
-      "line dance"
+      "dandiya raas",
+      "electro dance",
+      "conga",
+      "bailecito",
+      "breakdance",
+      "baladi"
     ]
   },
   "interaction.group": {
@@ -4583,12 +4597,12 @@
     "description": "Collaborative group activities ranging from mundane events to dramatic fictional scenarios",
     "total": 70,
     "examples": [
-      "battling supernatural forces",
-      "escaping a cult",
-      "performing a musical",
-      "participating in a heist",
-      "playing a tabletop board game",
-      "surviving a disaster"
+      "pursuing a dream",
+      "conducting a science experiment",
+      "competing in a reality show",
+      "dealing with a life-threatening illness",
+      "finding inner peace",
+      "battling supernatural forces"
     ]
   },
   "interaction.individualDetailed": {
@@ -4597,12 +4611,12 @@
     "description": "Highly specific, multi-step physical actions and behavioral sequences performed by individuals",
     "total": 214,
     "examples": [
-      "types on a calculator, frowns at the result, and then tries a different calculation",
-      "rubs hands together to warm them up, blows on them, and then tucks them into pockets",
-      "sprinkles salt on food, takes a bite, and then adds a bit more",
-      "shakes a snow globe, watches the snow settle, and then sets it back on the shelf",
-      "sprays a cleaning solution on a surface, wipes it down with a cloth, and then steps back to admire the shine",
-      "spins a globe, stops it with a finger, and then leans in to look closer"
+      "nods head in agreement, smiles, and then adds a comment",
+      "wraps a gift, ties a bow, and then attaches a gift tag",
+      "buttons up coat, wraps a scarf around neck, and steps outside into the cold",
+      "bites into a crisp apple, wipes juice from chin, and then takes another bite",
+      "dabs at a stain on shirt, frowns, and heads to the bathroom to clean it",
+      "smiles widely, laughs, and then covers mouth in embarrassment"
     ]
   },
   "interaction.individual": {
@@ -4611,12 +4625,12 @@
     "description": "Simple, everyday physical gestures, adjustments, and actions performed by a single person",
     "total": 424,
     "examples": [
-      "sips from a straw",
-      "aligns stack of papers by tapping bottom on desk",
-      "hops on one foot",
-      "spits out gum",
-      "shields eyes from the sun",
-      "sprays on perfume"
+      "wrings hands nervously",
+      "rolls eyes",
+      "rolls neck to loosen muscles",
+      "blots lipstick with a tissue",
+      "shreds paper",
+      "scuffs shoe on the ground"
     ]
   },
   "interaction.martialArt": {
@@ -4625,12 +4639,12 @@
     "description": "Traditional and modern martial arts and combat systems from around the world",
     "total": 110,
     "examples": [
-      "vale tudo",
-      "kalaripayattu",
+      "arnis",
       "brazilian jiu-jitsu",
-      "banshay",
-      "bajiquan",
-      "krav maga"
+      "kobudo",
+      "dumog",
+      "daito-ryu aiki-jujutsu",
+      "muay thai"
     ]
   },
   "interaction.microRitual": {
@@ -4639,12 +4653,12 @@
     "description": "Tiny unspoken modern behaviors and automatic everyday rituals",
     "total": 62,
     "examples": [
-      "smelling second-hand book before reading first page",
-      "adjusting ring after washing hands that never faked moisture alarm yet",
-      "refilling water bottle to exact top every time like ritual",
-      "shaking juice carton like maracas before opening",
-      "drinking water before bed that guarantees one more toilet ritual at 3am",
-      "saying we should catch up when both know never"
+      "saying bye seven times before actually leaving zoom",
+      "saying sorry to inanimate object after bumping it",
+      "checking if door locked after locking door twice then walking away then returning",
+      "passing neighbour with bins and both saying hiya with no second sentence",
+      "typing great then deleting to greatt then great with extra meaning",
+      "looking both ways before crossing one way street for illusion of safety"
     ]
   },
   "keyword.detailed": {
@@ -4653,12 +4667,12 @@
     "description": "Descriptive adjectives used to prompt high-resolution, intricate, and textured artwork",
     "total": 58,
     "examples": [
-      "fine-grained",
-      "detailed picture",
-      "stunningly-detailed",
+      "carefully-detailed",
       "meticulously-detailed",
-      "accurate",
-      "sharp-focus"
+      "richly-detailed",
+      "elaborate",
+      "skillfully-detailed",
+      "well-defined"
     ]
   },
   "keyword.epic": {
@@ -4667,12 +4681,12 @@
     "description": "Evocative adjectives for generating dramatic, majestic, and awe-inspiring visual atmospheres",
     "total": 129,
     "examples": [
-      "heavenly",
-      "unforgettable",
-      "formidable",
-      "intricate",
-      "lush",
-      "epochal"
+      "palatial",
+      "apotheotic",
+      "colossal",
+      "dramatic",
+      "colorful",
+      "cosmic"
     ]
   },
   "keyword.genre": {
@@ -4681,12 +4695,12 @@
     "description": "Sci-fi, historical, and punk-themed aesthetic art genres and styles",
     "total": 65,
     "examples": [
-      "retro-futurism",
-      "ancient",
-      "cyber-goth",
-      "futurism",
       "biopunk",
-      "cyber gothic"
+      "cyber-western",
+      "atompunk",
+      "cyberfunk",
+      "clockpunk",
+      "cybergrunge"
     ]
   },
   "keyword.glitch": {
@@ -4695,12 +4709,12 @@
     "description": "Digital and analog visual artifacts, distortions, and glitch effects",
     "total": 56,
     "examples": [
-      "signal degradation",
-      "lens streaking",
-      "color bleeding",
-      "image ghosting",
-      "interlacing",
-      "impairment"
+      "hardware malfunction",
+      "artifact",
+      "flicker",
+      "anomaly",
+      "scrambled signal",
+      "refraction"
     ]
   },
   "keyword.modifier": {
@@ -4709,12 +4723,12 @@
     "description": "Keywords that modify the style of an image (Noodle Soup prompts)",
     "total": 88,
     "examples": [
-      "street art",
-      "photorealism",
-      "doge",
-      "surrealism",
-      "american romanticism",
-      "hyperrealism"
+      "60s kitsch and psychedelia",
+      "abstract illusionism",
+      "cyberpunk aesthetic",
+      "fractalism",
+      "daguerreotype",
+      "inverted colors"
     ]
   },
   "keyword.negative": {
@@ -4723,12 +4737,12 @@
     "description": "Negative prompt keywords for avoiding bad anatomy, artifacts, and low quality",
     "total": 90,
     "examples": [
-      "low quality",
-      "cropped",
-      "pixelated",
-      "disjointed",
-      "shaky",
-      "3d"
+      "disorganized",
+      "distorted",
+      "sketches",
+      "close up",
+      "fused fingers",
+      "banding"
     ]
   },
   "keyword.prayer": {
@@ -4737,12 +4751,12 @@
     "description": "Quality-enhancing prompt modifiers for high resolution and masterpiece renders",
     "total": 67,
     "examples": [
-      "exquisite craftsmanship",
-      "high definition",
-      "gorgeous lighting",
-      "4k",
-      "cinematic",
-      "high-end"
+      "high-fidelity",
+      "extraordinary",
+      "top-quality",
+      "impeccable",
+      "elite",
+      "highly detailed"
     ]
   },
   "keyword.trending": {
@@ -4751,12 +4765,12 @@
     "description": "Keywords referencing trending or featured artwork on popular portfolio websites",
     "total": 35,
     "examples": [
+      "featured on 500px",
       "featured on deviantart",
-      "featured on zbrushcentral",
-      "trending on deviantart",
-      "unsplash contest winner",
-      "trending on artstation hd",
-      "featured on conceptartworld"
+      "trending on 500px",
+      "featured on getty images",
+      "featured on midjourney",
+      "featured on unsplash"
     ]
   },
   "keyword.unusual": {
@@ -4765,12 +4779,12 @@
     "description": "Adjectives describing weird, unique, unusual, or abnormal subjects",
     "total": 62,
     "examples": [
-      "unusual",
-      "strange",
-      "alien",
-      "curiosity-inducing",
-      "offbeat",
-      "crazy"
+      "uncanny",
+      "mystifying",
+      "out-of-the-box",
+      "phenomenal",
+      "remarkable",
+      "enigmatic"
     ]
   },
   "music.artist": {
@@ -4779,12 +4793,12 @@
     "description": "Diverse musical artists and bands with distinct musical styles",
     "total": 114,
     "examples": [
+      "oneohtrix point never",
+      "arcade fire",
+      "aphex twin",
       "antony and the johnsons",
-      "billie holiday",
-      "flying lotus",
-      "frank zappa",
-      "erykah badu",
-      "boards of canada"
+      "fats domino",
+      "frank zappa"
     ]
   },
   "music.bpm": {
@@ -4793,12 +4807,12 @@
     "description": "Various musical tempos measured in beats per minute",
     "total": 42,
     "examples": [
-      "240 bpm",
-      "135 bpm",
+      "280 bpm",
+      "55 bpm",
+      "290 bpm",
       "110 bpm",
-      "250 bpm",
-      "75 bpm",
-      "115 bpm"
+      "65 bpm",
+      "70 bpm"
     ]
   },
   "music.composer": {
@@ -4807,12 +4821,12 @@
     "description": "Famous classical and contemporary music composers",
     "total": 190,
     "examples": [
-      "sergei rachmaninov",
-      "louis andriessen",
-      "joe hisaishi",
-      "maurice ravel",
-      "johann christian bach",
-      "johannes brahms"
+      "mario davidovsky",
+      "antonín dvořák",
+      "alan hovhaness",
+      "charles-marie widor",
+      "danny elfman",
+      "antonio salieri"
     ]
   },
   "music.drop": {
@@ -4821,12 +4835,12 @@
     "description": "Specific electronic dance music subgenre drops and rhythmic transitions",
     "total": 39,
     "examples": [
+      "uk garage speed garage bassline drop",
       "deep house groove drop",
-      "bass house wobble drop",
-      "psytrance triplets drop",
-      "ambient house atmospheric swell drop",
-      "progressive house melodic drop",
-      "breakcore amen break chop drop"
+      "techno minimal drop",
+      "breakbeat snare rush drop",
+      "darkpsy intense hypnotic drop",
+      "hardcore rave piano stabs drop"
     ]
   },
   "music.dynamic": {
@@ -4835,12 +4849,12 @@
     "description": "Musical tempo, dynamic, and articulation terms with their definitions",
     "total": 89,
     "examples": [
-      "prestissimo (extremely fast, as fast as possible)",
-      "pesante (heavy, with a strong and weighty emphasis)",
-      "ritenuto (immediately slower tempo)",
-      "morendo (dying away, gradually softer and slower)",
-      "lento (slowly, at a slow tempo)",
-      "decrescendo (gradually getting softer)"
+      "marcando (marked, with distinct and emphasized accents)",
+      "con gioia (with joy, with a joyful and exuberant spirit)",
+      "crescendo poco a poco (gradually getting louder little by little)",
+      "con delicatezza (with delicacy, in a delicate and refined manner)",
+      "con agilità (with agility, with nimbleness and quickness)",
+      "agitato (agitated, with a sense of agitation or restlessness)"
     ]
   },
   "music.feature": {
@@ -4849,12 +4863,12 @@
     "description": "Specific instrumental, vocal, and atmospheric musical elements and techniques",
     "total": 206,
     "examples": [
-      "rhythmic spoon percussion",
-      "dramatic key modulations",
-      "chanting choirs",
-      "driving rhythm section",
-      "airy flute melodies",
-      "industrial-sounding drum machines"
+      "harmonious vocals",
+      "samples from diverse musical genres",
+      "swirling hammond organ solos",
+      "vibrant brass solos",
+      "soaring electric guitar solos",
+      "complex polyrhythmic percussion"
     ]
   },
   "music.genre": {
@@ -4863,12 +4877,12 @@
     "description": "Diverse music genres ranging from electronic and rock to folk",
     "total": 305,
     "examples": [
-      "funk",
-      "grime",
-      "industrial rock",
-      "death-doom metal",
-      "industrial",
-      "sufi music"
+      "rap",
+      "breakcore",
+      "balearic beat",
+      "ambient dub",
+      "boogie",
+      "blues"
     ]
   },
   "music.harmony": {
@@ -4877,12 +4891,12 @@
     "description": "Various types of musical harmonies and chordal structures",
     "total": 38,
     "examples": [
-      "chromatic harmony",
-      "non-functional harmony",
-      "microtonal harmony",
-      "suspended harmony",
       "consonant harmony",
-      "minor harmony"
+      "tonal harmony",
+      "spectral harmony",
+      "gospel harmony",
+      "modal harmony",
+      "diatonic harmony"
     ]
   },
   "music.instrument": {
@@ -4891,12 +4905,12 @@
     "description": "Traditional, classical, and world music instruments",
     "total": 216,
     "examples": [
-      "celesta",
-      "cajón",
-      "indian harmonium",
-      "tongue drum",
-      "otamatone",
-      "maracas"
+      "sleigh bells",
+      "taonga pūoro",
+      "dulcimer",
+      "autoharp",
+      "concert harp",
+      "charango"
     ]
   },
   "music.key": {
@@ -4905,12 +4919,12 @@
     "description": "Major and minor musical keys",
     "total": 35,
     "examples": [
-      "a# major",
-      "g major",
-      "c# minor",
-      "gb major",
-      "a major",
-      "cb major"
+      "f# minor",
+      "c minor",
+      "a# minor",
+      "gb minor",
+      "c# major",
+      "g# major"
     ]
   },
   "music.melody": {
@@ -4919,12 +4933,12 @@
     "description": "Descriptive types of musical melodies with their definitions",
     "total": 94,
     "examples": [
-      "rhapsodic melody (improvisatory and free-flowing)",
-      "repetitive melody (with repeated patterns)",
-      "hypnotic melody (highly repetitive and trance-inducing)",
-      "circular melody (repeating patterns that circle back)",
-      "call and response melody (alternating phrases between different voices or instruments)",
-      "enigmatic melody (mysterious and puzzling in character)"
+      "hocket melody (interlocking notes between voices or instruments)",
+      "driving melody (energetic, urgent, and forward-moving)",
+      "angular chromatic melody (chromatic intervals with angular shape)",
+      "flamenco-inspired melody (incorporating elements of flamenco music)",
+      "disjunct melody (leapwise motion)",
+      "distorted melody (harshly overdriven and altered in timbre)"
     ]
   },
   "music.mode": {
@@ -4933,12 +4947,12 @@
     "description": "Various musical scales, modes, and traditional tonal systems",
     "total": 55,
     "examples": [
-      "altered scale mode",
-      "bhairav mode",
-      "lydian dominant mode",
-      "hijaz mode",
-      "half-whole diminished mode",
-      "dorian mode"
+      "balinese scale mode",
+      "blues scale mode",
+      "whole-tone scale mode",
+      "enigmatic scale mode",
+      "mixolydian mode",
+      "inscale scale mode"
     ]
   },
   "music.mood": {
@@ -4947,12 +4961,12 @@
     "description": "Emotional and atmospheric musical moods or vibes",
     "total": 117,
     "examples": [
-      "bold",
-      "reflective",
-      "hopeful",
-      "ominous",
-      "funky",
-      "sassy"
+      "intense",
+      "edgy",
+      "dynamic",
+      "brooding",
+      "grim",
+      "heartfelt"
     ]
   },
   "music.musicGenre": {
@@ -4961,12 +4975,12 @@
     "description": "Diverse global music genres and subgenres",
     "total": 63,
     "examples": [
-      "death metal",
+      "soca",
+      "synthwave",
       "acid house",
-      "post-punk",
-      "gothic rock",
-      "glitch hop",
-      "reggae"
+      "house",
+      "bebop",
+      "vaporwave"
     ]
   },
   "music.percussive": {
@@ -4975,12 +4989,12 @@
     "description": "Specific percussion instruments and percussive sound makers",
     "total": 145,
     "examples": [
-      "marimba",
-      "bass drum",
-      "egg shaker",
-      "drumstick",
-      "bamboo tube",
-      "kotsuzumi"
+      "thunder tube",
+      "kotsuzumi",
+      "agogo bells",
+      "agogô bells",
+      "bass drum pedal",
+      "bell tree"
     ]
   },
   "music.recording": {
@@ -4989,12 +5003,12 @@
     "description": "Various formats and styles of audio recordings",
     "total": 72,
     "examples": [
-      "historical recording",
-      "livestream concert recording",
-      "jam session recording",
-      "open mic recording",
-      "radio session recording",
-      "poetry reading recording"
+      "surround sound recording",
+      "bootleg recording",
+      "acapella recording",
+      "direct-to-disc recording",
+      "monaural recording",
+      "mono recording"
     ]
   },
   "music.rhythm": {
@@ -5003,12 +5017,12 @@
     "description": "Specific rhythmic patterns and timing structures in music",
     "total": 27,
     "examples": [
-      "broken rhythm",
-      "triple-meter rhythm",
-      "additive rhythm",
       "driving rhythm",
-      "four-on-the-floor rhythm",
-      "polyrhythmic rhythm"
+      "compound rhythm",
+      "irregular rhythm",
+      "free rhythm",
+      "stutter rhythm",
+      "syncopated rhythm"
     ]
   },
   "music.songSection": {
@@ -5017,12 +5031,12 @@
     "description": "Structural components and sections of a musical composition",
     "total": 37,
     "examples": [
-      "drum solo",
+      "drop",
       "solo",
-      "cadenza",
-      "middle eight",
-      "recapitulation",
-      "intro"
+      "guitar solo",
+      "bridge",
+      "acapella section",
+      "spoken word section"
     ]
   },
   "music.vocalStyle": {
@@ -5031,12 +5045,12 @@
     "description": "Specific vocal techniques, styles, and singing methods",
     "total": 187,
     "examples": [
-      "tunnel throat",
-      "mixed voice",
-      "patter singing",
       "scat",
-      "sibilance",
-      "scoop"
+      "ranchera",
+      "qawwali",
+      "warble",
+      "pansori",
+      "sprechgesang"
     ]
   },
   "music.vocal": {
@@ -5045,12 +5059,12 @@
     "description": "Descriptive styles and textures of vocal performances",
     "total": 119,
     "examples": [
-      "powerful gospel solos",
-      "bass vocals",
-      "melismatic vocals",
-      "baritone vocals",
-      "baritone storytelling",
-      "breathy vocals"
+      "spoken-word poetry",
+      "nasal vocals",
+      "smooth vocals",
+      "operatic coloratura",
+      "choral whispering",
+      "dramatic operatic arias"
     ]
   },
   "mythical.artifact": {
@@ -5059,12 +5073,12 @@
     "description": "Mythological, religious, and fictional magical items and artifacts",
     "total": 215,
     "examples": [
-      "sword of mercy",
-      "ameno-ukihashi",
-      "chandrahas",
-      "draupnir",
-      "cloak of invisibility",
-      "elixir of life"
+      "scrying mirror",
+      "narsil",
+      "ring of invisibility",
+      "kusanagi no tsurugi",
+      "ring of gyges",
+      "palladium"
     ]
   },
   "mythical.chinese": {
@@ -5073,12 +5087,12 @@
     "description": "Deities, creatures, and figures from Chinese mythology",
     "total": 83,
     "examples": [
-      "mazu (媽祖)",
-      "taotie (饕餮)",
-      "yi yin (伊尹)",
-      "yu shi (雨師)",
-      "yan di (炎帝)",
-      "yue lao (月老)"
+      "four symbols (四象) - azure dragon, white tiger, vermilion bird, black turtle",
+      "qilin (麒麟)",
+      "chang'e's rabbit (玉兔)",
+      "tieguai li (鐵拐李)",
+      "kui xing (魁星)",
+      "bi fang (畢方)"
     ]
   },
   "mythical.dndRace": {
@@ -5087,12 +5101,12 @@
     "description": "Playable character races from Dungeons and Dragons",
     "total": 66,
     "examples": [
-      "orc",
-      "autognome",
-      "centaur",
-      "grung",
-      "genasi",
-      "dragonborn"
+      "locathah",
+      "khenra",
+      "shadar-kai",
+      "tiefling",
+      "warforged",
+      "plasmoid"
     ]
   },
   "mythical.dragon": {
@@ -5101,12 +5115,12 @@
     "description": "Specific named dragons and dragon types from global mythologies",
     "total": 86,
     "examples": [
-      "thai phaya naga dragon",
+      "mongolian eternal dragon",
       "babylonian mušḫuššu dragon",
-      "roman draco dragon",
-      "irish ollipheist dragon",
-      "basque herensuge dragon",
-      "norse nidhogg dragon"
+      "chinese shenlong dragon",
+      "indonesian naga taksaka dragon",
+      "polynesian taniwha dragon",
+      "polish smok wawelski dragon"
     ]
   },
   "mythical.magicTheGathering": {
@@ -5115,12 +5129,12 @@
     "description": "Specific card names from the game Magic: The Gathering",
     "total": 32340,
     "examples": [
-      "jarl of the forsaken",
-      "steadfastness",
-      "castle",
-      "eldrazi",
-      "crystal golem",
-      "drought"
+      "the fourth doctor",
+      "gangrenous goliath",
+      "geist of the moors",
+      "liliana vess",
+      "ironscale hydra",
+      "hanweir battlements"
     ]
   },
   "mythical.magicType": {
@@ -5129,12 +5143,12 @@
     "description": "Various schools, disciplines, and types of magical arts",
     "total": 53,
     "examples": [
-      "nature magic",
-      "sorcery",
-      "astromancy",
-      "teleportation",
-      "chaos magic",
-      "pyromancy"
+      "abjuration",
+      "astral magic",
+      "technomancy",
+      "soul magic",
+      "divination",
+      "sorcery"
     ]
   },
   "mythical.mythicalCreature": {
@@ -5143,12 +5157,12 @@
     "description": "Famous monsters and creatures from global mythology and folklore",
     "total": 61,
     "examples": [
-      "vampire",
-      "ghoul",
-      "faun",
-      "banshee",
-      "wyvern",
-      "phoenix"
+      "mothman",
+      "basilisk",
+      "minotaur",
+      "gnome",
+      "jinn",
+      "cerberus"
     ]
   },
   "name.familyAfrica": {
@@ -5156,12 +5170,12 @@
     "category": "name",
     "total": 567,
     "examples": [
-      "lekota",
-      "effiong",
-      "lukhosi",
-      "kavango",
-      "mamba",
-      "tariq"
+      "mayeni",
+      "shabalala",
+      "anyanwu",
+      "luthuli",
+      "fofana",
+      "mansaray"
     ]
   },
   "name.familyEastAsia": {
@@ -5169,12 +5183,12 @@
     "category": "name",
     "total": 361,
     "examples": [
-      "arai",
-      "saito",
-      "dokgo",
-      "le",
-      "la",
-      "gyatso"
+      "son",
+      "dinh",
+      "gwak",
+      "hayashi",
+      "fu",
+      "gu"
     ]
   },
   "name.familyEurope": {
@@ -5182,12 +5196,12 @@
     "category": "name",
     "total": 619,
     "examples": [
-      "kravchenko",
-      "hill",
-      "brown",
-      "henry",
-      "blanchard",
-      "arnaud"
+      "farkas",
+      "o'neill",
+      "bos",
+      "alves",
+      "ciobanu",
+      "andersson"
     ]
   },
   "name.familyLatinAmerica": {
@@ -5195,12 +5209,12 @@
     "category": "name",
     "total": 781,
     "examples": [
-      "boaventura",
-      "acevedo",
-      "del real",
-      "herrera",
-      "aucali",
-      "baca"
+      "cordova",
+      "duarte",
+      "delgado",
+      "salomao",
+      "couto",
+      "cordero"
     ]
   },
   "name.familyMiddleEast": {
@@ -5208,12 +5222,12 @@
     "category": "name",
     "total": 649,
     "examples": [
-      "kurt",
-      "ibrahim",
-      "karatas",
-      "rayan",
-      "safadi",
-      "majid"
+      "idris",
+      "hosseini",
+      "hijazi",
+      "lutfi",
+      "hakim",
+      "karakaya"
     ]
   },
   "name.familySouthAsia": {
@@ -5221,12 +5235,12 @@
     "category": "name",
     "total": 1060,
     "examples": [
-      "sabir",
-      "gokhale",
-      "bajwa",
-      "kadam",
-      "eknath",
-      "dhingra"
+      "gulgule",
+      "singh",
+      "hassan",
+      "devadikar",
+      "gadre",
+      "devgan"
     ]
   },
   "name.familySpain": {
@@ -5234,12 +5248,12 @@
     "category": "name",
     "total": 1500,
     "examples": [
-      "jerez",
-      "vilches",
-      "mena",
-      "muñiz",
-      "posada",
-      "marin"
+      "abellan",
+      "egea",
+      "rosas",
+      "carnero",
+      "guillem",
+      "gaspar"
     ]
   },
   "name.familyUk": {
@@ -5247,12 +5261,12 @@
     "category": "name",
     "total": 1000,
     "examples": [
-      "mann",
-      "herbert",
-      "devine",
-      "fellows",
-      "dutton",
-      "ford"
+      "fletcher",
+      "mcdermott",
+      "dhillon",
+      "clarke",
+      "coleman",
+      "brown"
     ]
   },
   "name.familyUs": {
@@ -5260,12 +5274,12 @@
     "category": "name",
     "total": 2000,
     "examples": [
-      "singer",
-      "ramos",
-      "link",
-      "lambert",
-      "mcrae",
-      "maynard"
+      "wallace",
+      "sweeney",
+      "raymond",
+      "minor",
+      "taylor",
+      "lovett"
     ]
   },
   "name.givenAfrica": {
@@ -5273,12 +5287,12 @@
     "category": "name",
     "total": 1570,
     "examples": [
-      "mesfin",
-      "tofiq",
-      "manga",
-      "lwazi",
-      "nkazi",
-      "bukola"
+      "kazembe",
+      "ojok",
+      "mutua",
+      "oland",
+      "noyosi",
+      "chinedu"
     ]
   },
   "name.givenEastAsia": {
@@ -5286,12 +5300,12 @@
     "category": "name",
     "total": 598,
     "examples": [
-      "miyuki",
-      "trinh",
-      "shigeru",
-      "oanh",
-      "ren",
-      "ping"
+      "cuc",
+      "honoka",
+      "yuriko",
+      "kaili",
+      "hanh",
+      "huai"
     ]
   },
   "name.givenEurope": {
@@ -5299,12 +5313,12 @@
     "category": "name",
     "total": 439,
     "examples": [
-      "adam",
-      "leo",
-      "håkon",
-      "ivan",
-      "bence",
-      "emil"
+      "aino",
+      "ellie",
+      "ludovica",
+      "ksenia",
+      "ioannis",
+      "pía"
     ]
   },
   "name.givenLatinAmerica": {
@@ -5312,12 +5326,12 @@
     "category": "name",
     "total": 2728,
     "examples": [
-      "mautino",
-      "ermengarda",
-      "eliceo",
-      "bertina",
-      "guillermo",
-      "estanislao"
+      "nili",
+      "lourdes",
+      "crescenzo",
+      "albina",
+      "altea",
+      "corina"
     ]
   },
   "name.givenMiddleEast": {
@@ -5325,12 +5339,12 @@
     "category": "name",
     "total": 537,
     "examples": [
-      "mazin",
-      "hasna",
-      "kamila",
-      "jamal",
-      "inas",
-      "kadri"
+      "oded",
+      "lior",
+      "azhar",
+      "ehsan",
+      "can",
+      "cansu"
     ]
   },
   "name.givenSouthAsia": {
@@ -5338,12 +5352,12 @@
     "category": "name",
     "total": 1965,
     "examples": [
-      "dxun",
-      "dvon",
-      "dravya",
-      "dwok",
-      "dunay",
-      "dxen"
+      "dvaja",
+      "dwiya",
+      "duzan",
+      "dwoy",
+      "chita",
+      "dwir"
     ]
   },
   "name.givenSpain": {
@@ -5351,12 +5365,12 @@
     "category": "name",
     "total": 1500,
     "examples": [
-      "indalecio",
-      "ana cristina",
-      "clara isabel",
-      "maravillas",
-      "anna maria",
-      "dionisio"
+      "gloria",
+      "agueda",
+      "vasile",
+      "cristina",
+      "aitziber",
+      "adil"
     ]
   },
   "name.givenUk": {
@@ -5364,12 +5378,12 @@
     "category": "name",
     "total": 1957,
     "examples": [
-      "aizal",
-      "reginald",
-      "jude",
-      "kali",
-      "kaison",
-      "jordan"
+      "asa",
+      "ismaeel",
+      "izabella",
+      "sophia",
+      "isadora",
+      "imran"
     ]
   },
   "name.givenUs": {
@@ -5377,12 +5391,12 @@
     "category": "name",
     "total": 1918,
     "examples": [
-      "rhea",
-      "khloe",
-      "luna",
-      "kyrie",
-      "khaza",
-      "koen"
+      "soleil",
+      "aya",
+      "iyla",
+      "evan",
+      "clark",
+      "isabel"
     ]
   },
   "nature.aquaticPlant": {
@@ -5391,12 +5405,12 @@
     "description": "Floating, submerged, emergent, and water-edge plants",
     "total": 298,
     "examples": [
-      "cyperus alternifolius",
-      "narrow-leaved water plantain",
-      "brooklime",
-      "golden club",
-      "hornwort",
-      "bogmat"
+      "common wolffia",
+      "sabbatia stellaris",
+      "bullrush",
+      "american lotus",
+      "blue lotus",
+      "carex pseudocyperus"
     ]
   },
   "nature.areaOfNaturalBeauty": {
@@ -5405,12 +5419,12 @@
     "description": "Specific national parks, landmarks, and natural wonders worldwide",
     "total": 625,
     "examples": [
-      "almaty's medeo skating rink",
-      "the yellow mountain",
-      "nā pali coast",
-      "galapagos islands",
-      "devil's pool",
-      "cameron highlands"
+      "mount erebus",
+      "milford track",
+      "the tijuca forest national park",
+      "uluru (ayers rock)",
+      "the skellig islands",
+      "the vatnajökull glacier"
     ]
   },
   "nature.biome": {
@@ -5419,12 +5433,12 @@
     "description": "Diverse ecological biomes and natural environmental zones",
     "total": 62,
     "examples": [
-      "flooded savanna",
-      "maquis",
-      "riparian zone",
-      "savanna",
-      "polar desert",
-      "oasis"
+      "pelagic zone",
+      "wetland",
+      "alpine meadow",
+      "abyssal zone",
+      "cave system",
+      "estuary"
     ]
   },
   "nature.bulbousPlant": {
@@ -5433,12 +5447,12 @@
     "description": "Plants growing from bulbs and similar underground structures",
     "total": 428,
     "examples": [
-      "iris virginica",
-      "liriope muscari",
-      "lady's leek",
-      "iris germanica florentina",
-      "meadow saffron",
-      "ramsons"
+      "lily turf",
+      "blonde lilian",
+      "belladonna lily",
+      "anthericum torreyi",
+      "urginea maritima",
+      "allium paradoxum"
     ]
   },
   "nature.cloudType": {
@@ -5447,12 +5461,12 @@
     "description": "Specific meteorological cloud formations and types",
     "total": 40,
     "examples": [
-      "altocumulus",
-      "asperitas cloud",
-      "cumulonimbus",
-      "shelf cloud",
       "undulatus",
-      "stratocumulus"
+      "kelvin-helmholtz",
+      "cap cloud",
+      "pileus cloud",
+      "kelvin-helmholtz cloud",
+      "fallstreak cloud"
     ]
   },
   "nature.fern": {
@@ -5461,12 +5475,12 @@
     "description": "Ferns, fronds, and fern growth forms",
     "total": 424,
     "examples": [
-      "asplenium nigripes",
-      "oleandra mollis",
-      "aglaomorpha meyeniana",
-      "tectaria cicutaria",
-      "cryptogramma acrostichoides",
-      "parathelypteris simulata"
+      "regnellidium",
+      "angiopteris",
+      "polypodium virgianum",
+      "bradley's spleenwort",
+      "botrychium lunaria",
+      "cheilanthes lanosa"
     ]
   },
   "nature.flower": {
@@ -5475,12 +5489,12 @@
     "description": "Various flowering plants, herbs, and ornamental garden blooms",
     "total": 1518,
     "examples": [
-      "portulaca grandiflora",
-      "amberboa moschata",
-      "chinese wisteria (wisteria sinensis)",
-      "eastern silvery aster",
-      "florist's chrysanthemum",
-      "brodiaea (brodiaea)"
+      "encyclia orchid (encyclia)",
+      "gibraltar campion",
+      "aster novi-belgii",
+      "centaurea imperialis",
+      "hot water plant",
+      "lonicera (lonicera)"
     ]
   },
   "nature.fungus": {
@@ -5489,12 +5503,12 @@
     "description": "Assorted species of wild mushrooms and fungi",
     "total": 668,
     "examples": [
-      "narrowhead morel",
-      "soapy knight mushroom",
-      "tricholoma pardinum",
-      "shingled hedgehog mushroom",
-      "scaly pholiota",
-      "septobasidium pseudopedicellatum"
+      "mushroom pimple",
+      "potato wart fungus",
+      "tremella fuciformis",
+      "orange peel fungus",
+      "onion smut",
+      "octopus stinkhorn"
     ]
   },
   "nature.gemstone": {
@@ -5503,12 +5517,12 @@
     "description": "Various precious gemstones, crystals, and mineral specimens",
     "total": 375,
     "examples": [
-      "arsenopyrite",
-      "lemurian quartz",
-      "super seven",
-      "black obsidian",
-      "gold sheen obsidian",
-      "tugtupite"
+      "sugilite",
+      "cordierite",
+      "hambergite",
+      "dravite",
+      "dendritic opal",
+      "herkimer diamond"
     ]
   },
   "nature.grass": {
@@ -5517,12 +5531,12 @@
     "description": "Grasses and closely related narrow-leaved plants",
     "total": 463,
     "examples": [
-      "crowfoot grass",
-      "june grass",
-      "feathertop grass",
-      "drooping brome",
-      "eragrostis curvula",
-      "digitaria ischaemum"
+      "salt reed grass",
+      "zoysia",
+      "sweet sorghum",
+      "tare",
+      "setaria italica rubrofructa",
+      "tall meadow grass"
     ]
   },
   "nature.herb": {
@@ -5531,12 +5545,12 @@
     "description": "Herbaceous, culinary, medicinal, and non-woody plants",
     "total": 2279,
     "examples": [
-      "sanicula europaea",
-      "tropaeolum minus",
-      "sand devil's claw",
-      "sedum telephium",
-      "sarracenia flava",
-      "satureja vulgaris"
+      "shepherd's pouch",
+      "digitalis lutea",
+      "dog's mercury",
+      "asarabacca",
+      "indian breadroot",
+      "brassica oleracea gemmifera"
     ]
   },
   "nature.landscape": {
@@ -5545,12 +5559,12 @@
     "description": "Geological formations and large-scale geographical landscape features",
     "total": 51,
     "examples": [
-      "arch",
-      "atoll",
-      "pass",
-      "island",
-      "floodplain",
-      "oasis"
+      "lagoon",
+      "karst",
+      "natural bridge",
+      "mesa",
+      "hot spring",
+      "promontory"
     ]
   },
   "nature.mineral": {
@@ -5559,12 +5573,12 @@
     "description": "Specific mineral specimens, crystals, and semi-precious stones",
     "total": 538,
     "examples": [
-      "gibbsite",
-      "nephrite",
-      "dravite",
-      "hornfels",
-      "gabbro",
-      "fayalite"
+      "chrysoprase",
+      "thulite",
+      "barium sulphate",
+      "bank gravel",
+      "almandite",
+      "amazonite"
     ]
   },
   "nature.moonPhase": {
@@ -5573,12 +5587,12 @@
     "description": "Traditional, seasonal, and descriptive names for lunar phases",
     "total": 117,
     "examples": [
-      "alder moon",
-      "honey moon",
-      "blue moon",
+      "dog moon",
       "holly moon",
-      "half moon",
-      "milk moon"
+      "awakening moon",
+      "elder moon",
+      "darkest depths moon",
+      "hare moon"
     ]
   },
   "nature.mossAndLichen": {
@@ -5587,12 +5601,12 @@
     "description": "Mosses, liverworts, hornworts, and lichens",
     "total": 39,
     "examples": [
-      "beard moss",
-      "lichen",
+      "horsehair lichen",
       "archil",
-      "crotal",
-      "lecanora",
-      "basidiolichen"
+      "roccella tinctoria",
+      "basidiolichen",
+      "bog moss",
+      "beard moss"
     ]
   },
   "nature.naturalPhenomenon": {
@@ -5601,12 +5615,12 @@
     "description": "Rare atmospheric, meteorological, and natural optical phenomena",
     "total": 144,
     "examples": [
-      "alpha rhythm",
-      "systemic circulation",
-      "cortical potential",
-      "crepuscular rays",
-      "endogeny",
-      "alluvion"
+      "superbloom",
+      "delta wave",
+      "growth ring",
+      "polymorphism",
+      "single nucleotide polymorphism",
+      "alpha rhythm"
     ]
   },
   "nature.plantPart": {
@@ -5615,12 +5629,12 @@
     "description": "Visible botanical structures, organs, tissues, and growth forms",
     "total": 495,
     "examples": [
-      "ascus",
-      "quickset",
-      "leaf bud",
-      "amplexicaul leaf",
-      "cap",
-      "gametoecium"
+      "tetrasporangium",
+      "bud",
+      "peduncle",
+      "false fruit",
+      "basidium",
+      "achene"
     ]
   },
   "nature.plant": {
@@ -5629,12 +5643,12 @@
     "description": "Plants, botanical groups, and decorative foliage",
     "total": 882,
     "examples": [
-      "calyptridium umbellatum",
-      "dumb cane",
-      "apocynum pumilum",
-      "fern palm",
-      "acrogen",
-      "nerve plant"
+      "white melilot",
+      "dwarf mulberry",
+      "aerophyte",
+      "aglaonema modestum",
+      "kohleria",
+      "astragalus glycyphyllos"
     ]
   },
   "nature.sceneModifier": {
@@ -5643,12 +5657,12 @@
     "description": "Atmospheric conditions, weather, and mood modifiers for scenes",
     "total": 49,
     "examples": [
-      "cloudy",
-      "crepuscular rays",
-      "windswept",
-      "blue hour",
-      "dark skies",
-      "sunny"
+      "after rain",
+      "misty",
+      "wet",
+      "hurricane",
+      "tranquil",
+      "blue hour"
     ]
   },
   "nature.scene": {
@@ -5657,12 +5671,12 @@
     "description": "Diverse natural environments, biomes, and landscape settings",
     "total": 84,
     "examples": [
-      "cavern",
-      "coral reef",
-      "church",
-      "grassland",
-      "cave",
-      "delta"
+      "beach",
+      "track",
+      "savanna",
+      "rock pool",
+      "orchard",
+      "cenote"
     ]
   },
   "nature.shrub": {
@@ -5671,12 +5685,12 @@
     "description": "Woody shrubs, bushes, and low-growing perennial plants",
     "total": 2032,
     "examples": [
-      "hollyhock",
-      "salsola kali tenuifolia",
-      "dangleberry",
-      "capparis arborea",
-      "chaparral broom",
-      "capparis cynophallophora"
+      "gaylussacia brachycera",
+      "thevetia neriifolia",
+      "kalmia polifolia",
+      "anthyllis barba-jovis",
+      "larrea tridentata",
+      "american elder"
     ]
   },
   "nature.sky": {
@@ -5685,12 +5699,12 @@
     "description": "Specific sky conditions, times of day, and cloud formations",
     "total": 198,
     "examples": [
-      "clear azure sky",
-      "double rainbow sky",
-      "anticrepuscular rays sky",
-      "gloaming sky",
-      "blood red sky",
-      "clearing storm sky"
+      "milky way sky",
+      "crepuscular rays sky",
+      "deep space nebula sky",
+      "fire rainbow sky",
+      "heavy rainclouds",
+      "frosty morning sky"
     ]
   },
   "nature.soil": {
@@ -5699,12 +5713,12 @@
     "description": "Soils, clays, earths, sediments, and ground materials",
     "total": 69,
     "examples": [
-      "kaoline",
-      "podsol",
-      "diatomaceous earth",
-      "engobe",
+      "pipeclay",
+      "loam",
+      "mire",
+      "leaf soil",
       "leaf mould",
-      "kieselguhr"
+      "subsoil"
     ]
   },
   "nature.succulent": {
@@ -5713,12 +5727,12 @@
     "description": "Water-storing plants adapted to dry environments",
     "total": 75,
     "examples": [
-      "mistletoe cactus",
-      "acanthocereus pentagonus",
-      "hottentot fig",
-      "cactus",
-      "hedgehog cactus",
-      "lemaireocereus chichipe"
+      "lithops",
+      "echinocactus grusonii",
+      "aloe ferox",
+      "pitahaya cactus",
+      "hedgehog cereus",
+      "schlumbergera truncatus"
     ]
   },
   "nature.texture": {
@@ -5727,12 +5741,12 @@
     "description": "Assorted natural and artificial surface textures and patterns",
     "total": 167,
     "examples": [
-      "ice",
-      "peeling wallpaper",
-      "distressed plaster",
-      "woven basket",
-      "feathers",
-      "suede"
+      "coarse river sand",
+      "geometric shapes",
+      "embossed metal",
+      "textured plaster wall",
+      "shattered sea ice",
+      "leather with rivets"
     ]
   },
   "nature.treeType": {
@@ -5741,12 +5755,12 @@
     "description": "Various species of deciduous, coniferous, and tropical trees",
     "total": 71,
     "examples": [
-      "wisteria",
-      "aspen",
-      "fan palm",
+      "poplar",
+      "monkey puzzle tree",
+      "sugar maple",
       "walnut",
-      "mahogany",
-      "cherry blossom"
+      "teak",
+      "norfolk island pine"
     ]
   },
   "nature.tree": {
@@ -5755,12 +5769,12 @@
     "description": "Assorted tree species, fruiting trees, and woody plants",
     "total": 2787,
     "examples": [
-      "corylus cornuta",
-      "scented wattle",
-      "swamp white oak",
-      "red kauri",
-      "roystonea regia",
-      "rangpur lime"
+      "monterey cypress",
+      "black gum",
+      "abies grandis",
+      "breadfruit tree",
+      "cordia gerascanthus",
+      "acer japonicum"
     ]
   },
   "nature.tropicalHouseplant": {
@@ -5769,12 +5783,12 @@
     "description": "Tropical flowering plants, orchids, and decorative botanicals",
     "total": 104,
     "examples": [
-      "salvia",
-      "euphorbia",
+      "saintpaulia",
       "alternanthera",
-      "impatiens",
-      "aeschynanthus",
-      "fittonia"
+      "calathea",
+      "pilea",
+      "justicia",
+      "maxillaria"
     ]
   },
   "nature.vine": {
@@ -5783,12 +5797,12 @@
     "description": "Climbing, twining, trailing, and creeping plants",
     "total": 547,
     "examples": [
-      "confederate jasmine",
-      "cucurbita pepo",
-      "common hop",
-      "aristolochia clematitis",
-      "clematis verticillaris",
-      "hedera helix"
+      "squash vine",
+      "cucurbit",
+      "clematis versicolor",
+      "aristolochia macrophylla",
+      "air potato",
+      "american hop"
     ]
   },
   "nature.waterBody": {
@@ -5797,12 +5811,12 @@
     "description": "Various types of natural and artificial water formations",
     "total": 109,
     "examples": [
-      "lough",
-      "meltwater stream",
-      "river",
-      "moat",
-      "runnel",
-      "mud pool"
+      "barachois",
+      "dyke",
+      "geyser",
+      "anabranch",
+      "kettle lake",
+      "brook"
     ]
   },
   "nature.weather": {
@@ -5811,12 +5825,12 @@
     "description": "Meteorological events, cloud types, and severe weather conditions",
     "total": 320,
     "examples": [
-      "chain lightning",
-      "waterspout",
-      "thundershower",
-      "cirrus clouds",
-      "jet stream",
-      "catabatic wind"
+      "humid",
+      "southerly",
+      "chinook wind",
+      "atmospheric electricity",
+      "easter",
+      "firestorm"
     ]
   },
   "nature.weed": {
@@ -5825,12 +5839,12 @@
     "description": "Wild, volunteer, and aggressively spreading plants",
     "total": 137,
     "examples": [
-      "carlina acaulis",
-      "panamiga",
-      "gosmore",
-      "cirsium helenioides",
-      "alternanthera philoxeroides",
-      "ambrosia psilostachya"
+      "corn campion",
+      "roman nettle",
+      "canada thistle",
+      "bitterweed",
+      "cotton thistle",
+      "barbarea vulgaris"
     ]
   },
   "nature.wood": {
@@ -5839,12 +5853,12 @@
     "description": "Specific types of hardwood and softwood timber materials",
     "total": 83,
     "examples": [
-      "hardwood",
+      "cedar",
       "alder",
       "amendoim",
-      "tigerwood",
-      "pink ivory",
-      "ebony"
+      "birch",
+      "ash",
+      "figured bubinga"
     ]
   },
   "people.accent": {
@@ -5853,12 +5867,12 @@
     "description": "Various global and regional spoken accents and dialects",
     "total": 126,
     "examples": [
-      "andalusian",
-      "norwegian",
-      "glaswegian",
-      "belfast",
-      "ghanaian",
-      "indonesian"
+      "irish",
+      "polish",
+      "czech",
+      "caribbean",
+      "scandinavian",
+      "cornish"
     ]
   },
   "people.beautifulFeminine": {
@@ -5867,12 +5881,12 @@
     "description": "Adjectives describing feminine beauty, grace, and physical attractiveness",
     "total": 48,
     "examples": [
-      "delicate",
-      "alluring",
-      "angelic",
-      "lovely",
-      "petite",
-      "heavenly"
+      "ravishing",
+      "cute",
+      "beautiful",
+      "breathless",
+      "dazzling",
+      "sublime"
     ]
   },
   "people.beautifulMasculine": {
@@ -5881,12 +5895,12 @@
     "description": "Personality traits and physical characteristics associated with masculine appeal",
     "total": 106,
     "examples": [
-      "fully engaged",
-      "smooth skin",
-      "mischievous",
-      "muscular",
-      "loyal",
-      "serene"
+      "sophisticated",
+      "centered",
+      "awake",
+      "educated",
+      "faithful",
+      "chiseled cheekbones"
     ]
   },
   "people.bodyType": {
@@ -5895,12 +5909,12 @@
     "description": "Detailed descriptions of various human body shapes, builds, and proportions",
     "total": 115,
     "examples": [
-      "muscular and toned, balanced proportions",
-      "fat with evenly distributed weight",
-      "hourglass figure with short legs",
-      "apple-shaped with short torso",
-      "athletic and toned with defined abs",
-      "curvy silhouette with balanced proportions"
+      "stout and stocky with a low center of gravity",
+      "inverted triangle with lean lower body",
+      "apple-shaped torso with slim limbs",
+      "fat with a defined waist",
+      "broad chest and shoulders with slim hips",
+      "hourglass figure with prominent collarbones"
     ]
   },
   "people.celebrity": {
@@ -5909,12 +5923,12 @@
     "description": "Famous actors, singers, influencers, and members of British royalty",
     "total": 646,
     "examples": [
-      "miesha tate",
-      "emily vancamp",
-      "amanda cerny",
-      "camilla parker bowles",
-      "alanna masterson",
-      "charlotte flair"
+      "tom hanks",
+      "chloe grace moretz",
+      "chris pratt",
+      "aj lee",
+      "hannah simone",
+      "isidora goreshter"
     ]
   },
   "people.common": {
@@ -5923,12 +5937,12 @@
     "description": "Broad age groups, life stages, and general demographic categories",
     "total": 34,
     "examples": [
-      "woman",
-      "lady",
-      "adolescent",
-      "man",
-      "teenager",
-      "newborn"
+      "baby boomer",
+      "baby",
+      "youth",
+      "old man",
+      "kid",
+      "toddler girl"
     ]
   },
   "people.couple": {
@@ -5937,12 +5951,12 @@
     "description": "Various romantic, platonic, and professional two-person relationship dynamics",
     "total": 36,
     "examples": [
-      "married couple",
-      "roommates",
-      "couple",
       "double date",
-      "lovers",
-      "acquaintances"
+      "companions",
+      "teammates",
+      "pair",
+      "friends",
+      "colleagues"
     ]
   },
   "people.dance": {
@@ -5951,12 +5965,12 @@
     "description": "Traditional, cultural, and modern dance styles from around the world",
     "total": 119,
     "examples": [
-      "krumping dance",
-      "robot dance",
-      "tap dance",
-      "waltz",
-      "quickstep",
-      "pop and lock dance"
+      "kabuki dance",
+      "ukrainian hopak dance",
+      "khmer classical dance",
+      "macarena dance",
+      "african dance",
+      "norwegian halling dance"
     ]
   },
   "people.expression": {
@@ -5965,12 +5979,12 @@
     "description": "Highly detailed descriptions of facial expressions and emotional body language",
     "total": 471,
     "examples": [
-      "piercing eyes",
-      "puffed-out cheeks releasing air in a drawn-out sigh",
-      "furrowed brow with pursed lips and a distant gaze",
-      "sobbing uncontrollably with gasping breaths",
-      "scowl with furrowed brow and slightly bared teeth",
-      "quivering chin with misty eyes and slightly parted lips"
+      "slack-jawed expression with a stunned look and raised eyebrows",
+      "furrowed brow with lip bite and intense gaze",
+      "amused expression with slightly upturned lips and soft eyes",
+      "pensive gaze",
+      "crying silently with face hidden in hands",
+      "chortling with head tilted back and eyes half-closed"
     ]
   },
   "people.eyeColor": {
@@ -5979,12 +5993,12 @@
     "description": "Natural and fantasy eye colors including gem-like and vivid shades",
     "total": 46,
     "examples": [
-      "amethyst eyes",
-      "ice blue eyes",
-      "black eyes",
+      "dark brown eyes",
       "chestnut eyes",
-      "teal eyes",
-      "golden-brown eyes"
+      "hazel-green eyes",
+      "amber-gold eyes",
+      "ruby eyes",
+      "green eyes"
     ]
   },
   "people.festival": {
@@ -5993,12 +6007,12 @@
     "description": "Major international cultural, religious, and seasonal festivals and holidays",
     "total": 59,
     "examples": [
-      "fuji rock festival",
-      "burning man",
+      "independence day",
+      "coachella",
       "naadam festival",
-      "harbin ice festival",
-      "inty raymi",
-      "white nights festival"
+      "albuquerque international balloon fiesta",
+      "thanksgiving",
+      "lollapalooza"
     ]
   },
   "people.group": {
@@ -6007,12 +6021,12 @@
     "description": "Collective nouns and terms for various groups or gatherings of people",
     "total": 71,
     "examples": [
-      "gang",
-      "collection",
-      "council",
-      "squad",
-      "cohort",
-      "swarm"
+      "audience",
+      "attendees",
+      "customers",
+      "patrons",
+      "participants",
+      "clients"
     ]
   },
   "people.hairstyle": {
@@ -6021,12 +6035,12 @@
     "description": "Diverse haircuts, styling techniques, and hair textures for men and women",
     "total": 58,
     "examples": [
-      "caesar cut",
-      "bantu knots",
+      "bowl cut",
       "crew cut",
+      "dutch braid",
       "afro",
-      "undercut",
-      "bob cut"
+      "lob cut",
+      "microbraids"
     ]
   },
   "people.hobby": {
@@ -6035,12 +6049,12 @@
     "description": "Wide range of creative, physical, and intellectual hobbies and interests",
     "total": 291,
     "examples": [
-      "go",
-      "watercolor painting",
-      "beekeeping",
-      "map reading",
-      "skiing",
-      "collecting vintage toys"
+      "video gaming",
+      "online shopping",
+      "personal training",
+      "reflexology",
+      "hot air ballooning",
+      "psychic readings"
     ]
   },
   "people.job": {
@@ -6049,12 +6063,12 @@
     "description": "Various professional occupations, roles, and employment titles",
     "total": 612,
     "examples": [
-      "referee",
-      "actor/actress",
       "cashier",
-      "construction worker",
-      "machine operator",
-      "journeyman electrician"
+      "ticket agent",
+      "physician assistant",
+      "respiratory therapist",
+      "risk manager",
+      "radarman"
     ]
   },
   "people.makeupStyle": {
@@ -6063,12 +6077,12 @@
     "description": "Historical, trendy, and artistic makeup styles and cosmetic techniques",
     "total": 73,
     "examples": [
-      "sfx makeup",
-      "full glam",
-      "airbrush makeup",
-      "avant-garde makeup",
-      "cyberpunk makeup",
-      "glitter tears"
+      "cut crease",
+      "matte makeup",
+      "cat eye makeup",
+      "fluorescent makeup",
+      "glitter tears",
+      "feline flick"
     ]
   },
   "people.microArchetype": {
@@ -6077,12 +6091,12 @@
     "description": "Hyper-specific modern human niches and extremely specific personality types",
     "total": 59,
     "examples": [
-      "girl who urban forages in london zone 2 and sells pesto at farmers market",
-      "man who restores crt tvs to watch static aesthetically",
+      "guy whose personality is knowing where every tesco microwave is",
+      "girl who only wears clothes bought from men who are selling due to breakup",
+      "girl who keeps list of fallen leaves by date",
       "woman who breeds snails as pets with names from succession",
-      "woman who makes butter as personal brand",
-      "person whose calendar is entirely lunar phases and bin collection",
-      "guy who collects typewriters to never type"
+      "woman who forages in supermarket reduced aisle and calls it tasting menu",
+      "man who only eats airport food even when not traveling"
     ]
   },
   "people.microImperfection": {
@@ -6091,12 +6105,12 @@
     "description": "Subtle, organic skin, hair, and facial textures that ground AI portraits in raw reality",
     "total": 49,
     "examples": [
-      "worry lines",
-      "chickenpox scar",
-      "chin dimple",
-      "dry chapped hands",
+      "beauty mark",
+      "under-eye circles",
+      "forehead wrinkles",
+      "goosebumps",
       "baby hairs",
-      "peeling sun-kissed skin"
+      "neck sleep crease"
     ]
   },
   "people.posePortrait": {
@@ -6105,12 +6119,12 @@
     "description": "Specific camera angles, body positioning, and framing for portrait photography",
     "total": 45,
     "examples": [
-      "profile shot",
-      "3/4 shot",
-      "hand holding glasses",
-      "lying down",
-      "lying on their back",
-      "against a wall"
+      "walking towards the camera",
+      "crouched portrait",
+      "environmental portrait",
+      "leaning against a wall",
+      "hand running through hair",
+      "arms crossed"
     ]
   },
   "people.pose": {
@@ -6119,12 +6133,12 @@
     "description": "Dynamic body postures, gestures, and physical actions for characters",
     "total": 201,
     "examples": [
-      "looking straight into the camera",
-      "sitting with legs crossed",
-      "sitting with both legs extended",
-      "sitting on edge of chair or bench",
-      "sitting with hands on knees",
-      "smiling with lips closed"
+      "resting one hand on table or desk",
+      "sitting with legs folded under body",
+      "lying on side with knees pulled up in a fetal position",
+      "standing with one hand in pocket",
+      "leaning forward with elbows on knees",
+      "leaning forward with chin resting on both hands"
     ]
   },
   "people.profession": {
@@ -6133,12 +6147,12 @@
     "description": "Specific historical, scientific, and specialized professions and trades",
     "total": 60,
     "examples": [
-      "tanner",
       "advocate",
-      "silversmith",
-      "haberdasher",
+      "notary",
+      "apothecary",
       "taxidermist",
-      "falconer"
+      "zoologist",
+      "archaeologist"
     ]
   },
   "photography.apertureLook": {
@@ -6148,11 +6162,11 @@
     "total": 52,
     "examples": [
       "creamy bokeh",
-      "infinite focus",
-      "anamorphic bokeh",
-      "sunstar effect",
+      "sharp focus",
+      "soap bubble bokeh",
+      "glow effect",
       "f/22 pinhole diffraction",
-      "f/1.4 look"
+      "dreamy blur"
     ]
   },
   "photography.cameraMovement": {
@@ -6161,12 +6175,12 @@
     "description": "Cinematography terms for dynamic camera movements, rigs, and tracking shots",
     "total": 50,
     "examples": [
-      "360-degree rotation",
-      "flyover shot",
-      "snorricam",
-      "sweeping pan",
-      "crash zoom",
-      "jib shot"
+      "crane shot",
+      "drone flyby",
+      "time-lapse camera movement",
+      "timelapse",
+      "hyperlapse tracking",
+      "sweeping pan"
     ]
   },
   "photography.camera": {
@@ -6175,12 +6189,12 @@
     "description": "Specific models of professional cinema cameras, DSLRs, and digital cameras",
     "total": 187,
     "examples": [
-      "phase one iq250",
-      "nikon d750",
-      "imax hd camera",
-      "leica m3",
-      "canon",
-      "aaton ltr"
+      "leica m6",
+      "sony fdr-ax100",
+      "arri alexa mini",
+      "hasselblad x2d 100c",
+      "nizo s48",
+      "nikon d750"
     ]
   },
   "photography.composition": {
@@ -6189,12 +6203,12 @@
     "description": "Visual composition techniques, framing styles, and spatial balance methods",
     "total": 117,
     "examples": [
-      "parallel lines",
-      "closed composition",
-      "golden spiral",
-      "active space",
-      "foreground interest",
-      "leading lines"
+      "symmetry",
+      "grid composition",
+      "leading lines",
+      "dead space",
+      "dynamic symmetry",
+      "arabesque"
     ]
   },
   "photography.filmStock": {
@@ -6203,12 +6217,12 @@
     "description": "Specific brands, models, and ISO speeds of analog photographic film stocks",
     "total": 52,
     "examples": [
-      "cinestill 400d",
-      "fujicolor industrial 100",
-      "lomochrome metropolis",
+      "fujifilm neopan 400",
+      "fujifilm acros 100",
+      "ilford delta 3200",
       "foma fapan 100",
-      "fujichrome velvia 100",
-      "foma fomapan 400"
+      "kodak ektachrome e100",
+      "kentmere pan 400"
     ]
   },
   "photography.film": {
@@ -6217,12 +6231,12 @@
     "description": "Specific analog photography film types, brands, and ISO speeds",
     "total": 102,
     "examples": [
-      "kodak royal gold 400 film",
-      "kodak portra 400 film",
-      "kodak professional elite chrome extra color 800 film",
-      "polaroid 600 film",
-      "kodak colorplus 200 film",
-      "infrared film"
+      "fuji neopan 400 film",
+      "fujifilm 120 film",
+      "infrared film",
+      "fuji provia 3200f rdpiii film",
+      "ilford fp4 plus 125 film",
+      "fuji superia venus 800 film"
     ]
   },
   "photography.landscapeKeyword": {
@@ -6231,12 +6245,12 @@
     "description": "Broad photography concepts, subjects, and techniques related to outdoor photography",
     "total": 81,
     "examples": [
-      "lighting",
-      "stars",
-      "color",
-      "graveyards",
-      "forms",
-      "horizons"
+      "mountains",
+      "perspective",
+      "sky",
+      "close-ups",
+      "forests",
+      "coastlines"
     ]
   },
   "photography.landscapeSubjectDetailed": {
@@ -6245,12 +6259,12 @@
     "description": "Highly descriptive, full-sentence prompts of vivid nature and landscape scenes",
     "total": 158,
     "examples": [
-      "a breathtaking slot canyon with glowing orange light reflecting off wavy walls",
-      "a moody, rocky coastline with waves crashing against a dark basalt sea cave",
-      "a colorful wildflower meadow with a variety of species",
-      "a rugged mountain range with jagged peaks and glaciers",
-      "a vibrant coral reef with a variety of marine life",
-      "a rugged coastal headland with stunning vistas"
+      "a peaceful zen garden with meticulously raked sand around large mossy stones",
+      "a volcanic island with rugged coastlines and lava fields",
+      "a picturesque coastline with rugged cliffs and sandy beaches",
+      "a colorful geothermal landscape with hot springs and bubbling mud pots",
+      "a dramatic thunderstorm brewing over a vast golden wheat field",
+      "a massive sand dune rising out of the desert"
     ]
   },
   "photography.landscapeSubject": {
@@ -6259,12 +6273,12 @@
     "description": "Various natural and man-made outdoor locations, structures, and landscape features",
     "total": 132,
     "examples": [
-      "driftwood",
-      "slot canyon",
-      "bog",
-      "park",
-      "mountain ridge",
-      "outcropping"
+      "mud flat",
+      "waterfall",
+      "lake",
+      "trestle",
+      "dock",
+      "abandoned building"
     ]
   },
   "photography.lensType": {
@@ -6273,12 +6287,12 @@
     "description": "General categories, optical designs, and specialized styles of photographic lenses",
     "total": 52,
     "examples": [
-      "prime lens",
-      "helios 44-2 lens",
+      "normal lens",
+      "reflex lens",
+      "standard lens",
       "zoom",
-      "pinhole",
-      "fresnel lens",
-      "telephoto"
+      "varifocal",
+      "ultra-wide lens"
     ]
   },
   "photography.lens": {
@@ -6287,12 +6301,12 @@
     "description": "Specific focal lengths and exact branded camera lens models",
     "total": 87,
     "examples": [
-      "85mm",
-      "fujifilm xf 10-24mm",
-      "fujifilm xf 8-16mm",
-      "canon rf 100-500mm",
-      "fujifilm xf 16-55mm",
-      "canon rf 15-35mm"
+      "canon ef 85mm",
+      "fujifilm xf 18-55mm",
+      "sigma 105mm",
+      "100mm",
+      "sony fe 100mm",
+      "nikon af-s 14-24mm"
     ]
   },
   "photography.lightSource": {
@@ -6301,12 +6315,12 @@
     "description": "Natural, artificial, and specialized light sources and lighting equipment",
     "total": 64,
     "examples": [
-      "matchstick",
-      "searchlight",
+      "oil lamp light",
+      "glow stick",
+      "blue hour",
       "beauty dish",
       "incandescent bulb",
-      "lantern",
-      "torch"
+      "flashgun"
     ]
   },
   "photography.light": {
@@ -6315,12 +6329,12 @@
     "description": "Descriptive lighting styles, natural light conditions, and illumination techniques",
     "total": 136,
     "examples": [
-      "futuristic lighting",
-      "caustics lights",
-      "antique lighting",
-      "front lighting",
-      "high key lighting",
-      "afternoon lighting"
+      "space lighting",
+      "chiaroscuro lighting",
+      "silhouette lighting",
+      "lit by street light",
+      "accent lighting",
+      "rim lighting"
     ]
   },
   "photography.lightingSetup": {
@@ -6329,12 +6343,12 @@
     "description": "Studio lighting techniques, setups, and directional illumination styles",
     "total": 52,
     "examples": [
-      "three-point lighting",
-      "rim lighting",
-      "silhouette lighting",
-      "hat lighting",
-      "under lighting",
-      "beauty dish lighting"
+      "checkerboard lighting",
+      "hair lighting",
+      "ring lighting",
+      "paramount lighting",
+      "footlighting",
+      "profile lighting"
     ]
   },
   "photography.opticalArtifact": {
@@ -6344,11 +6358,11 @@
     "total": 45,
     "examples": [
       "multi-element ghost flare",
-      "aspheric onion ring bokeh",
-      "spherical aberration",
-      "heat haze shimmer",
-      "veiling glare",
-      "wide-angle distortion"
+      "barrel distortion",
+      "film gate hair",
+      "red halation glow",
+      "light streak",
+      "lateral chromatic aberration"
     ]
   },
   "photography.opticalPhenomenon": {
@@ -6357,12 +6371,12 @@
     "description": "Light, color, reflection, refraction, and optical effects",
     "total": 30,
     "examples": [
-      "apparent movement",
-      "polarisation",
-      "fringe",
-      "optical aberration",
+      "aberration",
+      "horizontal parallax",
       "geocentric parallax",
-      "optical phenomenon"
+      "dichroism",
+      "optical aberration",
+      "x-ray diffraction"
     ]
   },
   "photography.perspective": {
@@ -6371,12 +6385,12 @@
     "description": "Camera angles, viewpoints, and geometric perspective techniques for visual framing",
     "total": 129,
     "examples": [
-      "zero-point perspective",
-      "reflected perspective",
-      "atmospheric perspective",
-      "extreme close-up perspective",
-      "telescopic perspective",
-      "fish-eye view"
+      "three-dimensional perspective",
+      "aerial perspective",
+      "micro perspective",
+      "second-person perspective",
+      "five-point perspective",
+      "horizon-level view"
     ]
   },
   "photography.photographer": {
@@ -6385,12 +6399,12 @@
     "description": "Names of famous photographers paired with their specific genres or styles",
     "total": 960,
     "examples": [
-      "joyce campbell (fine art photographer)",
-      "edward weston (modernist photographer)",
-      "edward burtynsky (documentary and fine art photographer)",
-      "diane arbus (portrait photographer)",
-      "alejandro kirchuk (documentary photographer)",
-      "dabboo ratnani (celebrity photographer)"
+      "lotte jacobi (portrait photographer)",
+      "zhang huan (conceptual photographer)",
+      "roman pyatkovka (portrait and fashion photographer)",
+      "michael yamashita (travel and documentary photographer)",
+      "rodrigo flores (documentary photographer)",
+      "martin parr (documentary and portrait photographer)"
     ]
   },
   "photography.portraitPhotographer": {
@@ -6399,12 +6413,12 @@
     "description": "Names of renowned portrait, fine art, and fashion photographers",
     "total": 79,
     "examples": [
-      "richard avedon",
-      "diane arbus",
-      "albert watson",
-      "dorothea lange",
-      "alec soth",
-      "joel meyerowitz"
+      "malick sidibé",
+      "andreas gursky",
+      "william eggleston",
+      "lee jeffries",
+      "margaret bourke-white",
+      "alec soth"
     ]
   },
   "photography.shotType": {
@@ -6413,12 +6427,12 @@
     "description": "Various camera angles and framing techniques for photography and film",
     "total": 43,
     "examples": [
-      "establishing shot",
+      "bird's-eye view",
+      "low angle shot",
+      "two shot",
       "candid shot",
-      "shoulder level shot",
-      "side-angle shot",
-      "headshot",
-      "hip level shot"
+      "bust shot",
+      "high angle shot"
     ]
   },
   "photography.summerScene": {
@@ -6427,12 +6441,12 @@
     "description": "Idyllic, warm-weather outdoor scenes, landscapes, and summer activities",
     "total": 47,
     "examples": [
-      "a canopy of green leaves forming a tunnel over a pathway",
-      "a rural farm with fields of crops and grazing cows",
-      "a family picnic on a blanket in a park",
-      "a rustic beach shack surrounded by sand dunes and sea grass",
-      "a colorful garden filled with tulips, daisies, and other summer blooms",
-      "a family camping trip in the mountains"
+      "a refreshing swimming hole surrounded by smooth river rocks and mossy trees",
+      "a sun-drenched patio with a glass of iced lemonade and blooming potted plants",
+      "a rolling green hill dotted with grazing sheep",
+      "a dusty hiking trail winding through a redwood forest with sunbeams",
+      "a beach at sunset",
+      "a thunderstorm rolling in over a prairie landscape"
     ]
   },
   "photography.summerTropicalBeach": {
@@ -6441,12 +6455,12 @@
     "description": "Sensory details and vibrant scenes of a tropical beach vacation",
     "total": 67,
     "examples": [
-      "the sight of a brilliant rainbow appearing over the water",
-      "a cool, refreshing sea breeze blowing in from the ocean",
-      "the gentle lapping of water on the shore, like a lullaby",
-      "a friendly game of beach volleyball in progress",
-      "the sound of distant thunderstorms, adding an air of mystery to the scene",
-      "a collection of colorful beach umbrellas providing welcome shade"
+      "a flock of pelicans soaring gracefully overhead",
+      "a school of playful dolphins jumping and diving in the distance",
+      "soft, powdery white sand stretching as far as the eye can see",
+      "a collection of colorful beach towels draped over chairs and umbrellas",
+      "red and orange hibiscus flowers scattered on the white sand",
+      "a friendly game of beach volleyball in progress"
     ]
   },
   "photography.surveillanceGlitch": {
@@ -6455,12 +6469,12 @@
     "description": "CCTV, thermal, dashcam, and baby monitor artifacts that shouldn't be there",
     "total": 56,
     "examples": [
-      "cctv of elevator counting down floors that do not exist",
-      "dashcam gps overlay showing location 2km north of actual road in field",
-      "security camera night vision eye glow from empty corner",
-      "cctv of empty restaurant where all chairs slightly rotated 2 degrees overnight same direction",
-      "parking camera plate recognition failing only on your car rendering as unknown",
-      "baby monitor replaying yesterday's audio"
+      "traffic cam speed readout of stationary car at 402 km hourly",
+      "baby monitor temperature reading 39 degrees on cold night",
+      "cctv of escalator counting steps people not counting",
+      "ring camera detecting package where there is none with weight estimated 4 kilograms",
+      "doorbell cam night vision that fails to show face when someone is at door but shows background sharp",
+      "parking surveillance showing car arriving with no driver exit"
     ]
   },
   "photojournalism.newsExtreme": {
@@ -6469,12 +6483,12 @@
     "description": "Catastrophic, world-altering, and extreme global news events and disasters",
     "total": 68,
     "examples": [
-      "a massive new environmental law is passed",
+      "a massive heatwave hits a major city, causing widespread power outages and water shortages",
       "a major sporting event is rocked by a cheating scandal",
-      "a major historical artifact is discovered, rewriting history as we know it",
-      "a small island nation becomes the first to achieve 100% renewable energy",
-      "a global agricultural blight rapidly destroys half of the world's wheat and corn crops",
-      "a major scientific breakthrough in the fight against cancer"
+      "a major new discovery in the world of materials science",
+      "a major new discovery in the world of neuroscience",
+      "a massive new dinosaur fossil is discovered",
+      "a major political scandal threatens a major leader's career"
     ]
   },
   "photojournalism.newsNormal": {
@@ -6483,12 +6497,12 @@
     "description": "Standard major news headlines covering science, politics, business, and society",
     "total": 57,
     "examples": [
-      "a major environmental initiative, such as the creation of a new national park or the protection of a threatened species",
-      "a breakthrough in agricultural technology allows crops to be grown in arid, desert conditions",
-      "a natural phenomenon, such as a solar eclipse or meteor shower, that captures the world's attention",
-      "a major scientific conference, featuring presentations by top researchers from around the world",
-      "a local community comes together to rebuild homes after a devastating local flood",
-      "a major labor union goes on a nationwide strike, halting public transit and shipping"
+      "a historic election, with record voter turnout and a groundbreaking candidate",
+      "a major political scandal, involving a high-ranking official in a major world government",
+      "a historic museum heist occurs, with thieves stealing priceless masterpieces overnight",
+      "a massive clean-up effort is organized by volunteers on a heavily polluted public beach",
+      "a major breakthrough in space exploration, such as the discovery of a new planet or the launch of a new mission to the moon",
+      "a major business scandal, such as a ponzi scheme or insider trading"
     ]
   },
   "photojournalism.newsSpecific": {
@@ -6497,12 +6511,12 @@
     "description": "Highly detailed, specific descriptions of major global news events and crises",
     "total": 38,
     "examples": [
+      "a historic environmental recovery: the bald eagle population is officially declared fully recovered and removed from the endangered species list",
       "a global chip shortage: supply chain disruptions halt production of smartphones, cars, and medical equipment worldwide",
-      "a major political scandal: a top government official is caught in a sexting scandal, leading to calls for his resignation and damaging his political career",
-      "a major civil rights movement: the black lives matter movement gains widespread support and leads to major policy changes, including police reform and the removal of confederate statues",
-      "a devastating building collapse: a multi-story residential building in mumbai collapses overnight, triggering a frantic search for survivors",
       "a high-profile corporate corruption trial: the chief executive of an energy giant goes on trial for multi-billion-dollar fraud and embezzlement",
-      "a major banking collapse: one of the country's oldest financial institutions declares bankruptcy, sparking market panic"
+      "a groundbreaking archaeological discovery: researchers in egypt unearth a pristine, undisturbed royal tomb dating back three thousand years",
+      "a landmark supreme court ruling: justices hand down a historic decision on privacy rights in the digital age, limiting government surveillance",
+      "a devastating building collapse: a multi-story residential building in mumbai collapses overnight, triggering a frantic search for survivors"
     ]
   },
   "photojournalism.styleProtest": {
@@ -6511,12 +6525,12 @@
     "description": "Various photographic styles and techniques used in photojournalism and documentary photography",
     "total": 38,
     "examples": [
-      "drone photography: capturing birds-eye-view angles of massive crowds to illustrate the sheer scale and layout of public demonstrations",
-      "forced perspective photography: composing elements at different distances to create a striking visual relationship or a sense of scale",
-      "unposed candid portraiture: capturing subjects unaware of the camera to document authentic, unvarnished human reactions and interactions",
-      "multi-media storytelling: using a combination of photography, video, and audio to tell a powerful and impactful story about the protests and the issues they address",
+      "tintype and wet plate photography: employing historic nineteenth-century processes to produce highly textured, hauntingly historicized portraits",
+      "macro photography: focusing on the small details of protests and individual participants",
+      "intentional camera movement: deliberately moving the camera during a longer exposure to create a dynamic, abstract representation of chaos and action",
+      "retro photography: using vintage or outdated equipment to create a unique and stylized look",
       "selective focus photography: using a shallow depth of field to isolate a single protester, sign, or detail while blurring the surrounding crowd",
-      "tintype and wet plate photography: employing historic nineteenth-century processes to produce highly textured, hauntingly historicized portraits"
+      "cinematic photojournalism: utilizing anamorphic lenses, wide aspect ratios, and dramatic color grading to evoke a movie-like atmosphere"
     ]
   },
   "photojournalism.types": {
@@ -6525,12 +6539,12 @@
     "description": "Diverse subjects and thematic beats covered in photojournalism and documentary reporting",
     "total": 87,
     "examples": [
-      "aging infrastructure and maintenance issues",
-      "investigative reporting on government corruption and scandals",
-      "disabilities and accessibility",
-      "gender identity and gender expression",
-      "coverage of student protests and movements, including those for gun control and against student debt",
-      "environmental issues"
+      "crime and law enforcement",
+      "immigration and refugees",
+      "aviation and aerospace photojournalism, covering space launches, aviation shows, and aerospace engineering",
+      "medical breakthroughs and innovations",
+      "humanitarian crises and aid efforts",
+      "health and healthcare"
     ]
   },
   "places.home": {
@@ -6539,12 +6553,12 @@
     "description": "Various types of residential dwellings and architectural housing styles",
     "total": 103,
     "examples": [
-      "hacienda",
-      "a frame",
-      "micro home",
-      "midcentury modern",
-      "mobile home",
-      "villa"
+      "yurt",
+      "tipi",
+      "manufactured home",
+      "shotgun house",
+      "container home",
+      "earthship"
     ]
   },
   "places.interiorSpace": {
@@ -6553,12 +6567,12 @@
     "description": "Diverse indoor environments ranging from mundane rooms to specialized workspaces",
     "total": 481,
     "examples": [
-      "blacksmith smithy",
-      "butterfly house",
-      "staff room",
-      "tapestry room",
-      "movie theater auditorium",
-      "tavern"
+      "tool shed",
+      "ship bridge",
+      "grand ballroom",
+      "convenience store",
+      "apothecary",
+      "attic bedroom"
     ]
   },
   "places.liminal": {
@@ -6567,12 +6581,12 @@
     "description": "Transitional and eerie everyday places that evoke nostalgia, unease, or dreamlike stillness",
     "total": 63,
     "examples": [
-      "empty hotel hallway with flickering fluorescents",
-      "hotel bathroom with water running but no guest",
+      "empty locker room with dripping showers",
+      "underground pedestrian tunnel with puddles",
       "empty bowling alley with all pins standing",
-      "indoor mall fountain with no water",
-      "empty hotel pool at dawn",
-      "empty waiting room with a ticking clock"
+      "empty lecture hall with projector still on",
+      "hotel breakfast buffet set up before guests arrive",
+      "gas station at night in heavy rain"
     ]
   },
   "places.nonEuclidean": {
@@ -6581,12 +6595,12 @@
     "description": "Impossible architecture and spaces that break physical rules",
     "total": 62,
     "examples": [
-      "bathroom mirror reflecting room with extra person behind",
-      "staircase that returns you one floor higher when you go down",
+      "campus quad whose paths avoid where people walk",
       "mirror maze that reflects person who is not you",
-      "houseboat that is moored but drifts between cities",
-      "roadside diner that exists only when it rains",
-      "campus quad whose paths avoid where people walk"
+      "elevator that opens on floor that does not exist",
+      "apartment with balcony that overlooks its own living room",
+      "gallery where paintings are windows into other rooms of gallery",
+      "office where windows show night inside day outside"
     ]
   },
   "places.public": {
@@ -6595,12 +6609,12 @@
     "description": "Common public venues, recreational areas, and civic facilities",
     "total": 94,
     "examples": [
-      "beach resort",
-      "community park",
-      "boat ramp",
-      "beach park",
-      "beach access",
-      "community center"
+      "hospital",
+      "fishing pier",
+      "art museum",
+      "children's museum",
+      "fire station",
+      "food court"
     ]
   },
   "places.roomType": {
@@ -6609,12 +6623,12 @@
     "description": "Specific, often historical or grand interior rooms and specialized chambers",
     "total": 71,
     "examples": [
+      "conservatory",
+      "parlor",
+      "art studio",
+      "darkroom",
       "armory",
-      "trophy room",
-      "barroom",
-      "pantry",
-      "dressing room",
-      "observatory"
+      "refectory"
     ]
   },
   "places.room": {
@@ -6623,12 +6637,12 @@
     "description": "Standard functional rooms and spaces found in typical modern homes",
     "total": 51,
     "examples": [
-      "laundry room",
-      "mail room",
-      "home gym",
-      "playroom",
-      "sunroom",
-      "mudroom"
+      "conservatory",
+      "mudroom",
+      "pantry",
+      "boardroom",
+      "home office",
+      "garage"
     ]
   },
   "places.urbanFeature": {
@@ -6637,12 +6651,12 @@
     "description": "Structural elements, fixtures, and infrastructure found in city environments",
     "total": 196,
     "examples": [
-      "speed bump",
-      "esplanade",
-      "food truck",
-      "helipad",
-      "exhaust vent",
-      "monument"
+      "pedestrian underpass",
+      "boulevard",
+      "gutter",
+      "billboard",
+      "wharf",
+      "park bench"
     ]
   },
   "places.venue": {
@@ -6651,12 +6665,12 @@
     "description": "Event venues for sports, performance, nightlife, conventions, and public gatherings",
     "total": 506,
     "examples": [
-      "greek amphitheater",
-      "rooftop terrace venue",
-      "broadway theater",
-      "casino floor",
-      "brewpub",
-      "game show studio"
+      "cricket ground",
+      "polo field",
+      "aquarium auditorium",
+      "chapel",
+      "band shell",
+      "grand opera house"
     ]
   },
   "plot.action": {
@@ -6665,12 +6679,12 @@
     "description": "High-stakes, thrilling scenarios involving combat, heists, rescues, and survival",
     "total": 66,
     "examples": [
-      "fighting off a boarding party on a cargo plane",
-      "disarming a bomb with seconds to spare",
       "intercepting a deadly smuggler shipment at sea",
-      "participating in a high-speed car chase",
-      "breaking into a secure location",
-      "breaking out of a high-tech underwater prison"
+      "stopping a rogue government agency or corporation",
+      "defending against a zombie outbreak",
+      "stopping a dangerous new technology or invention from falling into the wrong hands",
+      "infiltrating a criminal organization",
+      "rescuing a captive or hostage"
     ]
   },
   "plot.arthouse": {
@@ -6679,12 +6693,12 @@
     "description": "Introspective narratives focusing on emotional struggles, relationships, and personal crises",
     "total": 66,
     "examples": [
-      "facing an ethical dilemma",
-      "struggling with spirituality and religious beliefs",
-      "struggling with addiction",
-      "exploring their sexuality",
-      "going on a journey of self-discovery",
-      "being trapped in a dysfunctional relationship"
+      "challenging authority",
+      "making difficult life choices",
+      "coping with the sudden silence of a solitary rural existence",
+      "falling in love against all odds",
+      "mourning a relationship that never officially started",
+      "trying to escape a dangerous situation"
     ]
   },
   "plot.fantasy": {
@@ -6693,12 +6707,12 @@
     "description": "Magical and supernatural adventures involving mythical creatures, curses, and epic quests",
     "total": 66,
     "examples": [
-      "closing a rift opening into the elemental plane of fire",
-      "overcoming personal demons or fears",
-      "solving a mystical mystery",
-      "hunting down a legendary shape-shifting assassin",
-      "reclaiming a throne usurped by a puppet king",
-      "defeating a powerful sorcerer or evil entity"
+      "navigating through a treacherous mountain range",
+      "escaping from a parallel universe or alternate reality",
+      "navigating the shifting rules of a court of fae nobility",
+      "resisting the temptations of dark magic",
+      "deciphering an ancient prophecy etched on a colossal stone",
+      "surviving in a world ruled by magic-users"
     ]
   },
   "plot.general": {
@@ -6707,12 +6721,12 @@
     "description": "A mix of everyday life events, personal goals, and lighthearted adventures",
     "total": 109,
     "examples": [
-      "starting a detective agency",
-      "solving a puzzle",
-      "starting a startup",
-      "starting a haunted house business",
-      "participating in a beauty pageant",
-      "retiring from a lifelong career and finding a new purpose"
+      "going on a camping trip",
+      "participating in a talent show",
+      "adopting a difficult but lovable shelter animal",
+      "participating in a charity walk",
+      "rescuing a hostage",
+      "coaching an underdog youth sports team"
     ]
   },
   "plot.horror": {
@@ -6721,12 +6735,12 @@
     "description": "Horror and survival scenarios involving supernatural entities, monsters, and deadly environments",
     "total": 65,
     "examples": [
-      "unraveling the cosmic horror within a deep-sea drilling rig",
-      "escaping from a mad scientist's laboratory",
-      "fighting against a powerful demon",
-      "battling a powerful evil entity",
-      "fighting against an alien invasion",
-      "escaping from a mysterious underground bunker"
+      "surviving a night in a museum where the exhibits come alive aggressively",
+      "fighting against an evil spirit",
+      "escaping a house that rearranges its rooms overnight",
+      "escaping a remote gas station surrounded by shadowy creatures",
+      "investigating a cursed radio signal that causes hallucinations",
+      "fighting against an alien invasion"
     ]
   },
   "plot.musical": {
@@ -6735,12 +6749,12 @@
     "description": "Storylines focused on musical competitions, bands, solo artists, and creative collaborations",
     "total": 66,
     "examples": [
-      "overcoming the fear of failure in the music industry",
-      "learning to perform with a new musical partner",
-      "reconciling a classic orchestra with a modern hip-hop group",
-      "helping a formerly famous diva find her voice again",
+      "preparing for a music festival",
+      "struggling to write a hit song under a strict label deadline",
+      "finding the courage to perform in public after a personal loss",
+      "finding the courage to perform original music",
       "rekindling a love of music after a period of personal crisis",
-      "navigating the rivalry between two competing music academies"
+      "learning to perform in front of large crowds"
     ]
   },
   "plot.romance": {
@@ -6749,12 +6763,12 @@
     "description": "Romantic storylines about overcoming personal, social, and communication obstacles to find love",
     "total": 65,
     "examples": [
-      "coping with cultural or social differences",
-      "finding love while pursuing personal goals",
-      "navigating a romance that blooms during a scenic culinary tour",
-      "navigating the challenges of marriage or long-term commitment",
-      "falling in love while trapped together in a cozy cabin during a blizzard",
-      "rebuilding a marriage through couples counseling and shared adventures"
+      "discovering love while competing for the same professional promotion",
+      "building a relationship while overcoming personal demons or vices",
+      "falling in love during a high-stakes fake dating arrangement",
+      "dealing with the stigma of interracial or lgbtq relationships",
+      "navigating the ups and downs of a long-distance relationship",
+      "falling in love despite initial doubts"
     ]
   },
   "plot.scifiCyberpunk": {
@@ -6763,12 +6777,12 @@
     "description": "Cyberpunk scenarios involving hacking, rogue AI, cyborgs, and dystopian corporate espionage",
     "total": 66,
     "examples": [
-      "investigating a technological cover-up",
-      "uncovering a conspiracy to replace key political leaders with clones",
+      "battling against cyborgs or robots",
+      "navigating through a cyber-controlled wasteland",
+      "infiltrating a highly-secured cyber network",
       "infiltrating a top-secret laboratory or facility",
-      "negotiating with an underground dealer for illegal cybernetic upgrades",
-      "defending against a powerful hacker or criminal organization",
-      "investigating the mysterious murders of high-profile synthetic citizens"
+      "infiltrating a corporation or government facility",
+      "participating in a cyber-heist or data theft"
     ]
   },
   "plot.scifi": {
@@ -6777,12 +6791,12 @@
     "description": "Science fiction scenarios featuring space exploration, alien encounters, and planetary disasters",
     "total": 185,
     "examples": [
-      "escaping from a space-based monster or predator",
-      "uncovering a sinister conspiracy behind a planetary migration initiative",
-      "escaping from a space station",
-      "collecting valuable resources",
-      "infiltrating a space-based research facility or laboratory",
-      "developing new technology in space"
+      "attending a futuristic society",
+      "overcoming personal conflicts in space",
+      "participating in a space-based rescue mission",
+      "surviving in a post-apocalyptic world",
+      "preventing a disaster in time-travel",
+      "a team of rebels try to stop a massive asteroid from hitting earth"
     ]
   },
   "plot.war": {
@@ -6791,12 +6805,12 @@
     "description": "Military and tactical operations including covert missions, sieges, and defensive stands",
     "total": 66,
     "examples": [
-      "defending a vital mountain pass against overwhelming enemy forces",
-      "infiltrating enemy territory",
-      "overcoming resource or supply shortages",
-      "participating in a siege or assault",
-      "conducting a sabotage mission",
-      "conducting a reconnaissance mission"
+      "defending a field hospital during a surprise enemy counter-offensive",
+      "escaping from a minefield or other hazardous area",
+      "carrying out a dangerous mission",
+      "supporting a larger military operation",
+      "stopping a traitor or mole within the group",
+      "infiltrating enemy intelligence operations"
     ]
   },
   "science.astronomy": {
@@ -6805,12 +6819,12 @@
     "description": "Astronomical concepts, phenomena, and celestial structures like black holes and dark matter",
     "total": 54,
     "examples": [
-      "eclipse",
-      "comet trail",
-      "nebula",
-      "big bang",
-      "mercury",
-      "spiral galaxy"
+      "brown dwarf",
+      "white dwarf",
+      "interstellar medium",
+      "supernova",
+      "jupiter",
+      "pulsar"
     ]
   },
   "science.chemicalElement": {
@@ -6819,12 +6833,12 @@
     "description": "Various chemical elements from the periodic table",
     "total": 118,
     "examples": [
-      "nihonium",
+      "mercury",
+      "niobium",
+      "americium",
+      "zirconium",
       "copernicium",
-      "tellurium",
-      "silicon",
-      "cadmium",
-      "dubnium"
+      "terbium"
     ]
   },
   "science.constellation": {
@@ -6833,12 +6847,12 @@
     "description": "Names of recognized star constellations in the night sky",
     "total": 88,
     "examples": [
-      "pisces",
-      "mensa",
-      "scutum",
-      "antlia",
-      "cygnus",
-      "lupus"
+      "circinus",
+      "lepus",
+      "sculptor",
+      "crux",
+      "aquarius",
+      "delphinus"
     ]
   },
   "science.geometry": {
@@ -6847,12 +6861,12 @@
     "description": "Advanced mathematical shapes, fractals, attractors, and geometric concepts",
     "total": 532,
     "examples": [
-      "barnsley fern",
-      "regular tetrahedron",
-      "striation",
-      "regular icosahedron",
-      "ramification",
-      "radius"
+      "lorenz system",
+      "fibonacci spiral",
+      "ellipse",
+      "arch",
+      "lifeline",
+      "crenation"
     ]
   },
   "science.isotope": {
@@ -6861,12 +6875,12 @@
     "description": "Specific radioactive and stable isotopes of various chemical elements",
     "total": 56,
     "examples": [
-      "beryllium-10",
-      "radon-222",
-      "sodium-22",
-      "nitrogen-15",
-      "plutonium-239",
-      "carbon-12"
+      "iodine-131",
+      "americium-241",
+      "iodine-129",
+      "plutonium-241",
+      "fluorine-18",
+      "barium-133"
     ]
   },
   "science.laboratoryEquipment": {
@@ -6875,12 +6889,12 @@
     "description": "Lab glassware, instruments, and apparatus for scientific research and analysis",
     "total": 115,
     "examples": [
-      "cryogenic freezer",
-      "micropipette",
-      "burette",
-      "centrifuge",
+      "ph meter",
+      "biosafety cabinet",
       "laboratory clamp",
-      "co2 incubator"
+      "autoclave",
+      "geiger counter",
+      "laboratory bench with reagents"
     ]
   },
   "science.medicalImages": {
@@ -6889,12 +6903,12 @@
     "description": "Medical imaging techniques and diagnostic scanning procedures",
     "total": 45,
     "examples": [
-      "arthroscopy",
-      "scintigraphy",
-      "doppler imaging",
-      "thyroid scan",
-      "elastography",
-      "fmri"
+      "fundus photography",
+      "pet-mri",
+      "4d ultrasound",
+      "pet scan",
+      "photoacoustic imaging",
+      "cystoscopy"
     ]
   },
   "science.physicalPhenomenon": {
@@ -6903,12 +6917,12 @@
     "description": "Chemical, electrical, acoustic, energetic, and physical effects",
     "total": 493,
     "examples": [
-      "refraction",
-      "acoustic resistance",
-      "alternating electric current",
-      "aerosol",
-      "electrovalent bond",
-      "current"
+      "bond",
+      "neutron radiation",
+      "electron radiation",
+      "force per unit area",
+      "fireball",
+      "electrical energy"
     ]
   },
   "science.planetBody": {
@@ -6917,12 +6931,12 @@
     "description": "Specific planets, moons, asteroids, and other named celestial bodies",
     "total": 224,
     "examples": [
-      "nereid",
-      "hd 209458 b",
-      "halleys comet",
-      "mab",
-      "manwe",
-      "itokawa"
+      "gaspra",
+      "hiiaka",
+      "ison",
+      "steins",
+      "holmes",
+      "troilus"
     ]
   },
   "science.rejectedSuperpower": {
@@ -6931,12 +6945,12 @@
     "description": "Useless, creepy, or situationally cursed minor abilities",
     "total": 69,
     "examples": [
-      "makes any plant die 12 percent slower",
-      "can speak fluently to ants but they talk only about queens death",
-      "turns invisible only when no one including cameras is looking",
-      "can predict which lift door will open with 96 percent accuracy",
-      "power to make any plants double jointed",
-      "ability to turn invisible to automated customer service voice recognition"
+      "can make any queue move backwards by staring",
+      "ability to make any wikipedia rabbit hole end at surprisingly heavy page",
+      "can make any spoon reflect your face slightly fatter",
+      "ability to know exact bus arrival but only after bus left",
+      "ability to know someone else's password but mistype final character always",
+      "ability to make any pen run out precisely when signing important document"
     ]
   },
   "science.robotType": {
@@ -6945,12 +6959,12 @@
     "description": "Various types of industrial, agricultural, and specialized autonomous robots and drones",
     "total": 328,
     "examples": [
-      "retail robot",
-      "clockwork robot",
-      "hydraulic robot",
-      "gecko-inspired climber",
-      "hexapod robot",
-      "centaur robot"
+      "pet robot",
+      "chess-playing robot",
+      "multi-axis shaker table",
+      "autonomous surface vessel",
+      "hospitality robot",
+      "goods-to-person robot"
     ]
   },
   "science.scifiTech": {
@@ -6959,12 +6973,12 @@
     "description": "Fictional science fiction technology, gadgets, and futuristic devices",
     "total": 63,
     "examples": [
-      "gauss rifle",
-      "teleporter",
-      "brain-computer interface",
-      "android",
-      "mecha suit",
-      "warp gate"
+      "exosuit",
+      "terraforming device",
+      "transporter pad",
+      "quantum entanglement communicator",
+      "ringworld",
+      "android"
     ]
   },
   "science.star": {
@@ -6973,12 +6987,12 @@
     "description": "IAU-approved proper names for stars",
     "total": 627,
     "examples": [
-      "lionrock",
-      "mirach",
-      "menkent",
-      "propus",
-      "mouhoun",
-      "mesarthim"
+      "montuno",
+      "shama",
+      "nihal",
+      "formosa",
+      "irena",
+      "kurhah"
     ]
   },
   "set.describeStyle": {
@@ -6987,12 +7001,12 @@
     "description": "Eclectic art styles, hashtags, and artist names used in AI image generation",
     "total": 17756,
     "examples": [
-      "dark teal and emerald",
-      "mark lague",
-      "dark gray",
-      "kenneth rocafort",
-      "dark yellow and light black",
-      "dark green and gray"
+      "delicate materials",
+      "pink and brown",
+      "phil foglio",
+      "patrick brown",
+      "light violet and dark azure",
+      "light turquoise and dark silver"
     ]
   },
   "set.describeSubject": {
@@ -7001,12 +7015,12 @@
     "description": "Highly specific, random AI-generated image prompts and surreal subject descriptions",
     "total": 139614,
     "examples": [
-      "an abstract painting of a black white woman",
-      "a drawing of a flying machine with colored lines",
-      "a green crocodile with a paper in its mouth",
-      "a futuristic metal robot with green eyes in the image",
-      "a coffee shop with a wooden counter and tables",
-      "a beautiful woman with blue eyes posing"
+      "a white drawing showing green plants in a design",
+      "a man with glasses and a grey shirt and black pants",
+      "a pokemon town screen capture",
+      "a person in martial arts doing body surfing on his head stock photo",
+      "a blue and green rototiller in the hand of a man with a hat",
+      "a character with hair with soap bubbles"
     ]
   },
   "set.memeDescription": {
@@ -7015,12 +7029,12 @@
     "description": "Popular internet memes paired with brief descriptions of their visual content",
     "total": 44,
     "examples": [
+      "expectation vs. reality meme - two images contrasting ideal and actual outcomes",
       "chad vs. virgin meme - comparison of stereotypical alpha and beta males",
-      "futurama fry meme - fry squinting suspiciously",
-      "hide the pain harold meme - senior man forcing smile, eyes show pain",
-      "drake hotline bling meme - drake gesturing disapproval then approval in two panels",
-      "ancient aliens guy meme - man with wild hair gesturing \"aliens",
-      "bad luck brian meme - nerdy teen with braces and plaid vest"
+      "change my mind meme - steven crowder sitting behind \"change my mind\" sign",
+      "i don't always",
+      "galaxy brain meme - increasingly glowing brains with complex ideas",
+      "dancing pallbearers meme - ghanaian pallbearers dancing with coffin"
     ]
   },
   "set.meme": {
@@ -7029,12 +7043,12 @@
     "description": "Popular internet memes and viral image macros",
     "total": 44,
     "examples": [
-      "ain't nobody got time for that meme",
-      "confused math lady meme",
-      "dancing pallbearers meme",
-      "change my mind meme",
+      "awkward penguin meme",
+      "distracted boyfriend meme",
       "here comes dat boi meme",
-      "all your base are belong to us meme"
+      "bad luck brian meme",
+      "baby yoda meme",
+      "coffin dance meme"
     ]
   },
   "set.moviegenBench": {
@@ -7043,12 +7057,12 @@
     "description": "MovieGen Video Bench contains 1003 diverse prompts testing various aspects including human activities (motion, emotions), animals, nature/scenery, physics (fluids, gravity, collisions), and unusual subjects/activities. The prompts provide comprehensive coverage across high, medium and low motion scenarios.\n",
     "total": 1003,
     "examples": [
-      "A low-angle view of a majestic lion standing on a rocky outcrop, looking regal and powerful against the horizon.",
-      "Macro cinematography, slow motion shot: A sculptor's hands shape wet clay on a wheel, and as the wheel spins. Camera captures the tactile quality of the clay and the fluid motion of the sculptor’s hands.",
-      "A tsunami coming through an alley in Bulgaria, dynamic movement.",
-      "This close-up shot of a Victoria crowned pigeon showcases its striking blue plumage and red chest. Its crest is made of delicate, lacy feathers, while its eye is a striking red color. The bird’s head is tilted slightly to the side, giving the impression of it looking regal and majestic. The background is blurred, drawing attention to the bird’s striking appearance.",
-      "A litter of golden retriever puppies playing in the snow. Their heads pop out of the snow, covered in.",
-      "A man riding a horse through the Gobi Desert with a beautiful sunset behind him, movie quality."
+      "A person conducting an orchestra of flowers, each playing a different musical note.",
+      "A rapid tracking shot of small, big-eared gremlins on a wooden rollercoaster in a midcentury theme park. The gremlins have thin, scaly green skin with brown and black flecks. They stretch their spindly arms up and scream with wide, toothy grins as they race down a steep drop. The rollercoaster's honey-brown wooden tracks contrast with the bright, neon theme park colors. In the background, the ocean glimmers, its waves crashing against the shore, capturing the nostalgia of 1980s horror movies.",
+      "A young girl makes flowers grow simply by singing",
+      "People stroll along a vibrant city street, neon signs flashing and flickering overhead as cars pass by, and pedestrians weave through the bustling nightlife.",
+      "A peaceful monastery perches on a mountain cliff, with monks moving silently through the courtyard or sitting in meditation, overlooking a breathtaking view.",
+      "A magician takes off his performing mask."
     ]
   },
   "set.parti": {
@@ -7057,12 +7071,12 @@
     "description": "PartiPrompts (P2) is a rich set of over 1600 prompts in English. P2 can be used to measure model capabilities across various categories and challenge aspects.\n",
     "total": 1632,
     "examples": [
-      "a cat chasing a horse",
-      "molecule",
-      "a sunken submarine at the bottom of the ocean",
-      "a woman with long hair next to a luminescent bird",
-      "a group of penguins in a snowstorm",
-      "Painting of a panic-stricken creature, simultaneously corpselike and reminiscent of a sperm or fetus, whose contours are echoed in the swirling lines of the blood-red sky"
+      "A photo of an Athenian vase with a painting of pangolins playing soccer in the style of Egyptian hieroglyphics",
+      "a pirate ship",
+      "A Big Ben clock towering over the city of London",
+      "protein",
+      "A robot painted as graffiti on a brick wall. The words \"Fly an airplane\" are written on the wall. A sidewalk is in front of the wall, and grass is growing out of cracks in the concrete.",
+      "A helicopter flies over Yosemite."
     ]
   },
   "sport.all": {
@@ -7071,12 +7085,12 @@
     "description": "Various athletic sports, gymnastics, and competitive physical activities",
     "total": 470,
     "examples": [
-      "field lacrosse",
-      "wakesurfing",
-      "martial arts",
-      "sambo",
-      "pushball",
-      "pétanque"
+      "hockey",
+      "alpine skiing",
+      "baton twirling",
+      "harness racing",
+      "cross-country running",
+      "arm wrestling"
     ]
   },
   "sport.equipment": {
@@ -7085,12 +7099,12 @@
     "description": "Athletic gear, protective equipment, training tools, and sport-specific apparatus",
     "total": 639,
     "examples": [
-      "smith machine",
-      "speed skate",
-      "softball base",
-      "wingsuit",
-      "swimming lane line",
-      "inline skate"
+      "camming device",
+      "rowing ergometer",
+      "life jacket",
+      "bicycle pump",
+      "american football",
+      "plyometric box"
     ]
   },
   "thing.adjective": {
@@ -7099,12 +7113,12 @@
     "description": "Adjectives describing physical textures and material conditions",
     "total": 71,
     "examples": [
-      "rough",
-      "elastic",
-      "chalky",
-      "feathered",
-      "knotty",
-      "rusty"
+      "wrinkled",
+      "scratchy",
+      "velvety",
+      "thorny",
+      "pliable",
+      "wavy"
     ]
   },
   "thing.armor": {
@@ -7113,12 +7127,12 @@
     "description": "Historical and modern protective armor, helmets, and tactical vests",
     "total": 171,
     "examples": [
-      "dwarven armor",
-      "backplate",
-      "aventail",
-      "armet helmet",
-      "chainmail hauberk",
-      "chainmail"
+      "leather breastplate",
+      "tassets",
+      "pauldrons",
+      "plate mail",
+      "poleyns",
+      "sallet helmet"
     ]
   },
   "thing.articlesAndParts": {
@@ -7127,12 +7141,12 @@
     "description": "Tableware, serving pieces, and manufactured articles",
     "total": 54,
     "examples": [
-      "butter knife",
-      "chopstick",
-      "dinner plate",
-      "breakable",
-      "dinner set",
-      "dinnerware"
+      "article of commerce",
+      "barbecue fork",
+      "ware",
+      "fish knife",
+      "tea set",
+      "dishware"
     ]
   },
   "thing.city": {
@@ -7141,12 +7155,12 @@
     "description": "Urban infrastructure, commercial buildings, and city street elements",
     "total": 216,
     "examples": [
-      "sidewalk",
-      "balcony",
-      "chiropractor",
-      "tea room",
-      "planetarium",
-      "alleyway"
+      "convenience store",
+      "utility pole",
+      "dry cleaner",
+      "library",
+      "donut shop",
+      "manhole cover"
     ]
   },
   "thing.containers": {
@@ -7155,12 +7169,12 @@
     "description": "Vessels, receptacles, cases, packaging, and storage objects",
     "total": 633,
     "examples": [
-      "beehive",
-      "ketchup bottle",
-      "font",
-      "dustbin",
-      "aerosol",
-      "ice pack"
+      "watering can",
+      "overnight case",
+      "pepper box",
+      "muffin case",
+      "nursing bottle",
+      "shopping basket"
     ]
   },
   "thing.coverings": {
@@ -7169,12 +7183,12 @@
     "description": "Covers, coatings, wraps, bedding, and protective layers",
     "total": 222,
     "examples": [
-      "oil color",
-      "spiral bandage",
-      "mercy seat",
-      "saran wrap",
-      "mattress cover",
-      "primer"
+      "varnish",
+      "capeline bandage",
+      "lapel",
+      "compress",
+      "bed covering",
+      "bootleg"
     ]
   },
   "thing.craftedObjects": {
@@ -7183,12 +7197,12 @@
     "description": "Artworks, representations, recordings, plans, and handmade creations",
     "total": 568,
     "examples": [
-      "handwork",
-      "semi-abstraction",
-      "cat scan",
-      "contact print",
-      "tormentor",
-      "autoradiograph"
+      "background",
+      "graven image",
+      "cyclorama",
+      "embroidery",
+      "diaglyph",
+      "waxwork"
     ]
   },
   "thing.cursedObject": {
@@ -7197,12 +7211,12 @@
     "description": "Everyday objects that feel haunted, watched, or subtly wrong",
     "total": 61,
     "examples": [
-      "chair that is always warm",
-      "ceiling fan that spells words in shadow",
-      "vending machine that dispenses one extra cursed snack",
-      "lamp that turns on a second after you turn it off",
-      "balloon that follows you at eye level indoors",
-      "bag of ikea spare screws that multiplies"
+      "baby monitor that plays a lullaby no one recorded",
+      "music box that winds itself",
+      "glasses that show your house with all doors open",
+      "bag of ikea spare screws that multiplies",
+      "second toothbrush that appears and disappears",
+      "porcelain doll with warm hands"
     ]
   },
   "thing.decorations": {
@@ -7211,12 +7225,12 @@
     "description": "Ornaments, adornments, insignia, trim, and decorative objects",
     "total": 322,
     "examples": [
-      "fess",
-      "jolly roger",
-      "buhl",
-      "broach",
-      "american flag",
-      "cross"
+      "square and rabbet",
+      "surbase",
+      "sword knot",
+      "star-spangled banner",
+      "rosemaling",
+      "standard"
     ]
   },
   "thing.devices": {
@@ -7225,12 +7239,12 @@
     "description": "Mechanical, electrical, optical, musical, scientific, and technical devices",
     "total": 3847,
     "examples": [
-      "machine bolt",
-      "scroll saw",
-      "mandolin",
-      "water clock",
-      "main beam headlamp",
-      "magic eye"
+      "compound microscope",
+      "epee",
+      "eyeglasses",
+      "bench press",
+      "spreader",
+      "backscratcher"
     ]
   },
   "thing.equipment": {
@@ -7239,12 +7253,12 @@
     "description": "Specialized apparatus, installations, kits, and operational gear",
     "total": 610,
     "examples": [
-      "electronic foetal monitor",
-      "high bar",
-      "cue ball",
-      "tuner",
-      "photographic material",
-      "scintigraph"
+      "materiel",
+      "life preserver",
+      "impedimenta",
+      "handball",
+      "chappe telegraph",
+      "cascade liquefier"
     ]
   },
   "thing.everyday": {
@@ -7253,12 +7267,12 @@
     "description": "Common household objects, appliances, and everyday personal items",
     "total": 243,
     "examples": [
-      "office",
-      "bed",
-      "elevator",
-      "bath mat",
-      "door handle",
-      "colander"
+      "can opener",
+      "drill",
+      "spoon",
+      "mirror",
+      "lunch box",
+      "picnic blanket"
     ]
   },
   "thing.fabric": {
@@ -7267,12 +7281,12 @@
     "description": "Various natural and synthetic textiles and fabric materials",
     "total": 56,
     "examples": [
-      "corduroy",
-      "cotton",
-      "houndstooth",
-      "velvet",
-      "organza",
-      "tweed"
+      "hemp",
+      "satin",
+      "bamboo fabric",
+      "lycra",
+      "angora",
+      "tulle"
     ]
   },
   "thing.fantasy": {
@@ -7281,12 +7295,12 @@
     "description": "Fantasy characters, magical items, and mythical creatures",
     "total": 146,
     "examples": [
-      "crypt",
-      "necromancer",
-      "magical power",
-      "apprentice",
-      "hobbits",
-      "black ice"
+      "survivor",
+      "figure",
+      "limit",
+      "fang",
+      "breaking point",
+      "king"
     ]
   },
   "thing.foundInWall": {
@@ -7295,12 +7309,12 @@
     "description": "Truly weird discoveries from home renovations and demolitions",
     "total": 60,
     "examples": [
-      "shoebox diorama of living room with previous owners frozen mid dinner",
-      "shrink wrapped vhs of static labeled watch when you move",
-      "shampoo bottle full of screws",
-      "rusted lunchbox with rotting union newsletter from 1973",
-      "bouquet of dried flowers wired into stud still flowering",
-      "box of vhs porn labeled home repairs 1987"
+      "band aid tin full of teeth that are all same molar",
+      "time capsule from only two years ago already cemented",
+      "floor safe with combination written on inside of safe",
+      "newspaper from future date with your obituary redacted",
+      "folded up mcdonald's bag with human baby teeth",
+      "rusted lunchbox with rotting union newsletter from 1973"
     ]
   },
   "thing.furniture": {
@@ -7309,12 +7323,12 @@
     "description": "Various types of indoor and outdoor seating and storage furniture",
     "total": 58,
     "examples": [
-      "wardrobe",
-      "pew",
-      "coat rack",
-      "bar stool",
-      "ottoman",
-      "nesting tables"
+      "vanity",
+      "adirondack chair",
+      "nightstand",
+      "papasan chair",
+      "club chair",
+      "recliner"
     ]
   },
   "thing.gadget": {
@@ -7323,12 +7337,12 @@
     "description": "Electronic devices, musical gadgets, and modern technological equipment",
     "total": 417,
     "examples": [
-      "wireless charger",
-      "electric can opener",
-      "electric knife",
-      "doorbell camera",
-      "cable box",
-      "electric saw"
+      "usb flash drive",
+      "personal locator beacon",
+      "mri machine",
+      "home security camera",
+      "hearing aid",
+      "in-car gps"
     ]
   },
   "thing.gemstone": {
@@ -7337,12 +7351,12 @@
     "description": "Precious and semi-precious gemstones and mineral crystals",
     "total": 59,
     "examples": [
-      "rhodonite",
-      "carnelian",
-      "spinel",
-      "moonstone",
-      "garnet",
-      "chrysoberyl"
+      "jasper",
+      "kunzite",
+      "lapis lazuli",
+      "topaz",
+      "amber",
+      "garnet"
     ]
   },
   "thing.icon": {
@@ -7351,12 +7365,12 @@
     "description": "Common digital interface icons and simple graphic symbols",
     "total": 132,
     "examples": [
-      "tools",
-      "tennis",
-      "power button",
-      "pencil",
-      "ribbon",
-      "unlock"
+      "x mark",
+      "compass",
+      "unlock",
+      "star",
+      "button",
+      "tree"
     ]
   },
   "thing.implements": {
@@ -7365,12 +7379,12 @@
     "description": "Hand tools, utensils, controls, and practical implements",
     "total": 857,
     "examples": [
-      "mahlstick",
-      "abrader",
-      "burr drill",
-      "bevel",
-      "accelerator pedal",
-      "billy club"
+      "smoothing plane",
+      "bone china",
+      "meat hook",
+      "plough",
+      "blade",
+      "malacca"
     ]
   },
   "thing.impossibleTool": {
@@ -7379,12 +7393,12 @@
     "description": "Surreal and impossible tools that should not exist but look convincing in product shots",
     "total": 53,
     "examples": [
-      "compass that points to next place you will lose phone",
-      "stapler that staples moment to memory permanently",
-      "heat gun that melts frozen small talk",
-      "nail gun that fires compliments that stick for two seconds",
-      "cable tie that ties together two different days",
-      "bucket that holds only sound of rain"
+      "scissors that cut only promises",
+      "power washer that washes off doubt",
+      "stud finder that finds confidence in walls",
+      "shovel that digs hole that digs itself deeper while you sleep",
+      "brush that sweeps under rug that sweeps under bigger rug",
+      "levelling tool that shows how tilted your life is"
     ]
   },
   "thing.layersAndBlocks": {
@@ -7393,12 +7407,12 @@
     "description": "Blocks, slabs, ingots, courses, layers, and compact forms",
     "total": 60,
     "examples": [
-      "bullion",
-      "backing",
-      "packing nut",
+      "tessera",
+      "cake",
+      "type",
       "interlayer",
-      "six-spot",
-      "square block"
+      "row",
+      "nut"
     ]
   },
   "thing.material": {
@@ -7407,12 +7421,12 @@
     "description": "Various raw materials, plastics, stones, and crafting substances",
     "total": 295,
     "examples": [
-      "blueprint paper",
-      "writing paper",
-      "tri-chad",
-      "sizing",
-      "size",
-      "tar paper"
+      "binder's board",
+      "rag paper",
+      "frosted glass",
+      "hyaline",
+      "adhesive material",
+      "corrugated cardboard"
     ]
   },
   "thing.metal": {
@@ -7421,12 +7435,12 @@
     "description": "Various metallic elements, alloys, and metal finishes",
     "total": 273,
     "examples": [
-      "tarnished silver",
-      "matte brass",
-      "lanthanum",
-      "invar",
-      "gold plating",
-      "brushed gold"
+      "monel",
+      "chrome",
+      "antique brass",
+      "frosted silver",
+      "panchaloha",
+      "antimony"
     ]
   },
   "thing.objectsAndComponents": {
@@ -7436,11 +7450,11 @@
     "total": 390,
     "examples": [
       "intermediate shroud",
-      "dsl",
-      "watch chain",
-      "t hinge",
-      "ready-made",
-      "surgical seam"
+      "sinker",
+      "ratlin",
+      "watch guard",
+      "men's room",
+      "slack"
     ]
   },
   "thing.office": {
@@ -7449,12 +7463,12 @@
     "description": "Financial tools, office supplies, and business-related items",
     "total": 68,
     "examples": [
-      "business card",
-      "adding machine",
-      "pen",
+      "filing tray",
+      "banknote",
       "laminator",
-      "desk lamp",
-      "spreadsheet"
+      "magnifying glass",
+      "sticky note",
+      "screwdriver"
     ]
   },
   "thing.paddingAndCushioning": {
@@ -7463,12 +7477,12 @@
     "description": "Cushions, mattresses, pads, stuffing, and impact-absorbing objects",
     "total": 47,
     "examples": [
-      "batting",
-      "cushion",
-      "potholder",
-      "lilo",
-      "seat cushion",
-      "gaddi"
+      "air mattress",
+      "falsie",
+      "bolster",
+      "head restraint",
+      "padding",
+      "throw pillow"
     ]
   },
   "thing.pattern": {
@@ -7477,12 +7491,12 @@
     "description": "Decorative geometric, textile, and camouflage visual patterns",
     "total": 115,
     "examples": [
-      "digital camouflage",
-      "chalk stripe",
-      "coin dot",
+      "cable knit",
+      "bargello",
+      "kanoko",
+      "bengal stripe",
       "awning stripe",
-      "harlequin",
-      "camouflage"
+      "argyle"
     ]
   },
   "thing.protectiveGear": {
@@ -7491,12 +7505,12 @@
     "description": "Armor, shields, guards, housings, canopies, and protective covers",
     "total": 221,
     "examples": [
-      "gambrel",
-      "knee piece",
-      "tester",
-      "ring armour",
-      "roller blind",
-      "jousting armour"
+      "bushing",
+      "kennel",
+      "cloche",
+      "baldachin",
+      "casquet",
+      "blinder"
     ]
   },
   "thing.retroTech": {
@@ -7505,12 +7519,12 @@
     "description": "Tactile, analog, and early digital consumer electronics that carry a strong physical aesthetic",
     "total": 55,
     "examples": [
-      "microcassette recorder",
-      "walkman",
-      "boombox",
+      "woodgrain console",
+      "calculator",
       "cassette deck",
-      "atari 2600 console",
-      "reel-to-reel recorder"
+      "early nokia phone",
+      "cassette tape",
+      "super 8 camera"
     ]
   },
   "thing.routesAndPassageways": {
@@ -7519,12 +7533,12 @@
     "description": "Roads, paths, ducts, corridors, ladders, and constructed ways",
     "total": 356,
     "examples": [
-      "rope ladder",
-      "headrace",
-      "access",
-      "escape hatch",
-      "air hose",
-      "lane"
+      "torpedo tube",
+      "portal",
+      "service entrance",
+      "shipway",
+      "ship route",
+      "riser pipe"
     ]
   },
   "thing.scary": {
@@ -7533,12 +7547,12 @@
     "description": "Creepy locations, paranormal entities, and horror-themed concepts",
     "total": 211,
     "examples": [
-      "poltergeist",
-      "grief and tragedy",
-      "dark basements",
-      "eerie graveyards",
-      "blood curdling screams",
-      "haunted ships"
+      "demonic possession",
+      "death rattle",
+      "foggy roads",
+      "black masses",
+      "full moon",
+      "cults"
     ]
   },
   "thing.sciFi": {
@@ -7547,12 +7561,12 @@
     "description": "Futuristic technology, AI systems, and science fiction transportation",
     "total": 204,
     "examples": [
-      "space colony support system",
-      "deep space data relay",
-      "personalized fitness trainer device",
-      "holographic storage device",
-      "nuclear fusion reactor",
-      "human augmentation implant"
+      "sub-orbital shuttle",
+      "telepathic interface implant",
+      "space rescue pod",
+      "cryo-chamber",
+      "spacecraft factory",
+      "smart grid system"
     ]
   },
   "thing.sheetsAndStrips": {
@@ -7561,12 +7575,12 @@
     "description": "Sheets, boards, bands, strips, panels, and flat manufactured pieces",
     "total": 225,
     "examples": [
-      "prong collar",
-      "baffle board",
-      "headstall",
-      "fin keel",
-      "cover slip",
-      "nameplate"
+      "gold foil",
+      "particle board",
+      "acetate disk",
+      "clerical collar",
+      "sellotape",
+      "armlet"
     ]
   },
   "thing.space": {
@@ -7575,12 +7589,12 @@
     "description": "Celestial bodies, nebulae, moons, stars, and cosmic phenomena",
     "total": 158,
     "examples": [
-      "millisecond pulsar",
-      "callisto",
-      "lysithea",
-      "hyades",
-      "euanthe",
-      "crab nebula"
+      "bok globule",
+      "standard model particles",
+      "dark matter",
+      "accretion disk",
+      "cosmic microwave background radiation",
+      "cosmic dust"
     ]
   },
   "thing.summer": {
@@ -7589,12 +7603,12 @@
     "description": "Summer recreation items, beach gear, and outdoor accessories",
     "total": 70,
     "examples": [
-      "fire pit",
-      "ice cream",
-      "beach umbrella",
-      "mosquito net",
-      "portable speaker",
-      "baseball cap"
+      "road bike",
+      "life jacket",
+      "flowy skirt",
+      "camping tent",
+      "beach towel",
+      "cotton candy"
     ]
   },
   "thing.surfaceFinish": {
@@ -7603,12 +7617,12 @@
     "description": "Material surface treatments, textures, and manufacturing finishes",
     "total": 164,
     "examples": [
-      "splatter-painted",
-      "spin-coated",
-      "tumbled",
-      "milled",
-      "stuccoed",
-      "natural-cleft"
+      "soft-touch",
+      "semi-aniline",
+      "charred",
+      "copper-plated",
+      "electropolished",
+      "nickel-plated"
     ]
   },
   "thing.surfaces": {
@@ -7617,12 +7631,12 @@
     "description": "Decks, counters, stages, worktops, faces, and constructed surfaces",
     "total": 186,
     "examples": [
-      "theatre stage",
-      "pargetting",
-      "prize ring",
-      "shoe collar",
-      "second deck",
-      "rostrum"
+      "spandrel",
+      "flying bridge",
+      "orlop",
+      "hurricane deck",
+      "ogive",
+      "scaffold"
     ]
   },
   "thing.systems": {
@@ -7631,12 +7645,12 @@
     "description": "Networks, assemblies, technical systems, and integrated equipment",
     "total": 166,
     "examples": [
-      "phone system",
-      "medline",
-      "walky-talky",
-      "resonator",
-      "quadraphony",
-      "assemblage"
+      "maze",
+      "telecommunication system",
+      "net",
+      "radio link",
+      "p.a. system",
+      "ship-towed long-range acoustic detection system"
     ]
   },
   "thing.tool": {
@@ -7645,12 +7659,12 @@
     "description": "Hand tools, power tools, and workshop equipment for construction and crafting",
     "total": 126,
     "examples": [
-      "bench grinder",
-      "hex key set",
-      "chainsaw",
-      "torque wrench",
-      "reciprocating saw",
-      "phillips screwdriver"
+      "wood chisel",
+      "cold chisel",
+      "cutting torch",
+      "floor jack",
+      "brick trowel",
+      "anvil"
     ]
   },
   "thing.toy": {
@@ -7659,12 +7673,12 @@
     "description": "Toys, playthings, and childhood objects for product shots, nostalgia, and whimsical scenes",
     "total": 54,
     "examples": [
-      "action figure",
-      "pogo stick",
-      "rubber duck",
-      "wooden blocks",
-      "slinky",
-      "plush unicorn"
+      "farm animal set",
+      "spinning top",
+      "frisbee",
+      "kaleidoscope",
+      "plush teddy bear",
+      "music box"
     ]
   },
   "thing.toysAndPlaythings": {
@@ -7673,11 +7687,11 @@
     "description": "Dolls, puppets, games, novelty toys, and play objects",
     "total": 59,
     "examples": [
+      "paper doll",
+      "jumping jack",
+      "whip top",
       "teeter-totter",
-      "tilting board",
-      "sand toy",
-      "hobbyhorse",
-      "sliding board",
+      "hand puppet",
       "sport kite"
     ]
   },
@@ -7687,12 +7701,12 @@
     "description": "Historical melee, ranged, and medieval combat weapons",
     "total": 55,
     "examples": [
-      "halberd",
+      "main-gauche",
+      "scimitar",
       "shillelagh",
-      "blowgun",
-      "greataxe",
       "bardiche",
-      "recurve bow"
+      "broadsword",
+      "glaive"
     ]
   },
   "thing.weapons": {
@@ -7701,12 +7715,12 @@
     "description": "Weapons, ammunition, ordnance, and military armaments",
     "total": 133,
     "examples": [
-      "depth bomb",
-      "smart bomb",
-      "blockbuster",
-      "a-bomb",
-      "aerial torpedo",
-      "blank shell"
+      "balloon bomb",
+      "gunnery",
+      "cartouch",
+      "blu-82",
+      "cruise missile",
+      "artillery shell"
     ]
   },
   "thing.websiteType": {
@@ -7715,12 +7729,12 @@
     "description": "Types of website by purpose, format, audience, and industry",
     "total": 505,
     "examples": [
-      "career website",
-      "theme park website",
-      "community garden website",
-      "file sharing website",
-      "investor relations website",
-      "journalism website"
+      "support forum",
+      "api documentation site",
+      "chatbot website",
+      "benefits portal",
+      "campground booking website",
+      "bike sharing website"
     ]
   },
   "thing.woodType": {
@@ -7729,12 +7743,12 @@
     "description": "Various tree species and types of woodworking lumber",
     "total": 150,
     "examples": [
-      "thuya",
       "freijo",
-      "elder",
-      "huon pine",
-      "agarwood",
-      "kauri"
+      "mahogany",
+      "jarrah",
+      "acacia",
+      "juniper",
+      "iroko"
     ]
   },
   "time.century": {
@@ -7743,12 +7757,12 @@
     "description": "Specific centuries spanning BC and AD historical timelines",
     "total": 37,
     "examples": [
-      "6th century",
-      "7th century",
-      "24th century",
-      "11th century bc",
-      "10th century bc",
-      "8th century"
+      "1st century",
+      "2nd century",
+      "8th century",
+      "6th century bc",
+      "23rd century",
+      "4th century bc"
     ]
   },
   "time.dayOfYear": {
@@ -7757,12 +7771,12 @@
     "description": "Specific calendar dates and notable days of the year",
     "total": 387,
     "examples": [
-      "february 18",
-      "december 29",
-      "june 12",
-      "july 10",
-      "february 25",
-      "january 16"
+      "january 13",
+      "july 17",
+      "january 6",
+      "february 1",
+      "july 27",
+      "january 24"
     ]
   },
   "time.decade": {
@@ -7771,12 +7785,12 @@
     "description": "Specific decades ranging from the 1800s to the 2050s",
     "total": 35,
     "examples": [
-      "1940s",
-      "1950s",
-      "2050s",
-      "1920s",
       "1840s",
-      "1860s"
+      "1870s",
+      "1950s",
+      "1930s",
+      "1830s",
+      "1970s"
     ]
   },
   "time.era": {
@@ -7785,12 +7799,12 @@
     "description": "Historical periods, cultural eras, and specific global conflicts",
     "total": 118,
     "examples": [
-      "northern renaissance",
-      "age of absolutism",
-      "age of enlightenment",
-      "renaissance",
-      "anglo-egyptian war",
-      "spanish-american war"
+      "balkan wars",
+      "war of 1812",
+      "american civil war",
+      "age of reason",
+      "enlightenment",
+      "world war i"
     ]
   },
   "time.festival": {
@@ -7799,12 +7813,12 @@
     "description": "Global cultural, religious, and film festivals and holidays",
     "total": 196,
     "examples": [
-      "edinburgh fringe",
-      "indra jatra",
-      "awa odori",
-      "pohela boishakh",
-      "lhabab duchen",
-      "rann utsav"
+      "aomori nebuta festival",
+      "qingming festival",
+      "gudi padwa",
+      "diwali",
+      "cannes film festival",
+      "deepavali"
     ]
   },
   "time.historicalEra": {
@@ -7813,12 +7827,12 @@
     "description": "Historical empires, dynasties, and major technological or cultural ages",
     "total": 148,
     "examples": [
-      "abbasid caliphate",
-      "post-cold war era",
-      "computer age",
-      "age of sail",
-      "classical antiquity",
-      "age of steam"
+      "jin dynasty",
+      "progressive era",
+      "maya civilization",
+      "pax americana",
+      "sasanian empire",
+      "aztec empire"
     ]
   },
   "time.season": {
@@ -7827,12 +7841,12 @@
     "description": "Astronomical, cultural, commercial, agricultural, and natural seasons",
     "total": 241,
     "examples": [
-      "gossamer summer",
-      "mid-autumn",
-      "cherry blossom season",
-      "dry-cold season",
-      "late autumn",
-      "boating season"
+      "late winter",
+      "djilba",
+      "allergy season",
+      "aurora season",
+      "berry season",
+      "draft season"
     ]
   },
   "time.timeOfDay": {
@@ -7841,12 +7855,12 @@
     "description": "Specific times of day and associated lighting or atmospheric conditions",
     "total": 201,
     "examples": [
-      "crepuscule",
-      "shadow hour",
-      "morning hour",
-      "midday light",
-      "night fog",
-      "owl-light"
+      "midnight sun",
+      "mid-morning",
+      "mid-night",
+      "wee hours",
+      "twilight hour",
+      "pre-dawn"
     ]
   },
   "time.year": {
@@ -7855,12 +7869,12 @@
     "description": "Specific individual years spanning the 19th to 21st centuries",
     "total": 251,
     "examples": [
-      "2098",
-      "1853",
-      "1859",
-      "1890",
-      "1969",
-      "1973"
+      "1963",
+      "1896",
+      "1877",
+      "1891",
+      "1860",
+      "2064"
     ]
   },
   "typography.feature": {
@@ -7869,12 +7883,12 @@
     "description": "Typographic design features, spacing, and specific letterform characteristics",
     "total": 69,
     "examples": [
-      "shortened descenders",
-      "bracketed serifs",
-      "geometric shapes",
-      "loose kerning",
-      "playful swashes",
-      "overshooting"
+      "wide tracking",
+      "contextual shaping",
+      "high x-height",
+      "cupped serifs",
+      "airy spacing",
+      "cramped leading"
     ]
   },
   "typography.fontPairing": {
@@ -7883,12 +7897,12 @@
     "description": "Two or three typefaces that work well together, such as a heading, body and accent font",
     "total": 225,
     "examples": [
-      "work sans and bitter font pairing",
-      "graphik and lyon font pairing",
-      "epunda slab and epunda sans font pairing",
-      "family, berkeley mono and suisse int'l font pairing",
-      "basic commercial, gt super and benton sans font pairing",
-      "redonda and source code pro font pairing"
+      "kaio, krilin and lapidar font pairing",
+      "coco water, noir et blanc and basteleur font pairing",
+      "ubuntu bold and nanum gothic font pairing",
+      "adelle and adelle sans font pairing",
+      "epilogue and baskervville font pairing",
+      "bangers and playfair display font pairing"
     ]
   },
   "typography.fontType": {
@@ -7897,12 +7911,12 @@
     "description": "Typographic design movements and historical font classifications",
     "total": 62,
     "examples": [
-      "geometric typography",
+      "bauhaus typography",
+      "blackletter typography",
+      "modern typography",
       "constructivist typography",
-      "psychedelic typography",
-      "ornamental typography",
-      "transitional typography",
-      "futuristic typography"
+      "pixel typography",
+      "expanded typography"
     ]
   },
   "typography.font": {
@@ -7911,12 +7925,12 @@
     "description": "Specific named typefaces and popular font families",
     "total": 2405,
     "examples": [
-      "kite one font",
-      "roboto font",
-      "kavivanar font",
-      "bodoni font",
-      "kode mono font",
-      "long cang font"
+      "crimson text font",
+      "offside font",
+      "allkin font",
+      "duru sans font",
+      "grenze font",
+      "kadwa font"
     ]
   },
   "typography.style": {
@@ -7925,12 +7939,12 @@
     "description": "Font weights, widths, and specific stylistic typeface variations",
     "total": 76,
     "examples": [
-      "thin style font",
-      "embossed style font",
+      "ultra bold style font",
       "italic style font",
-      "heavy italic style font",
-      "extra light style font",
-      "semi expanded style font"
+      "condensed bold style font",
+      "extra bold italic style font",
+      "semi-bold style font",
+      "wide style font"
     ]
   },
   "typography.typefaceStyle": {
@@ -7939,12 +7953,12 @@
     "description": "Various font styles, historical typefaces, and typographic classifications",
     "total": 69,
     "examples": [
-      "caroline minuscule",
-      "art deco",
-      "oblique font",
-      "geometric serif",
-      "display typeface",
-      "humanist serif"
+      "gothic sans",
+      "didone",
+      "geometric sans",
+      "egyptienne",
+      "grotesque",
+      "bastarda"
     ]
   },
   "typography.wordArt": {
@@ -7953,12 +7967,12 @@
     "description": "Textures, materials, and visual effects applied to text and typography",
     "total": 137,
     "examples": [
-      "holographic foil text",
-      "knotted text",
-      "arched text",
-      "golden text",
-      "spiraled text",
-      "striped text"
+      "checkered text",
+      "diamond-encrusted text",
+      "halftone dot text",
+      "brushstroke text",
+      "frosty text",
+      "camouflage text"
     ]
   },
   "vehicle.aircraft": {
@@ -7967,12 +7981,12 @@
     "description": "Various types of airplanes, helicopters, and specialized aerial vehicles",
     "total": 126,
     "examples": [
-      "paramotor",
-      "blimp",
-      "electronic warfare aircraft",
-      "skycar",
-      "swing-wing aircraft",
-      "bomber"
+      "seaplane",
+      "ornithopter",
+      "hang glider",
+      "firefighting aircraft",
+      "ultralight aircraft",
+      "cargo helicopter"
     ]
   },
   "vehicle.car": {
@@ -7981,12 +7995,12 @@
     "description": "Specific modern car makes and models from various automotive manufacturers",
     "total": 329,
     "examples": [
-      "nissan pathfinder",
-      "fiat 500x",
-      "alfa romeo giulietta",
-      "ds 4",
+      "nissan rogue",
       "audi a7",
-      "bmw x5"
+      "chevrolet colorado",
+      "buick verano",
+      "ferrari 488",
+      "ford fiesta"
     ]
   },
   "vehicle.classicCar": {
@@ -7995,12 +8009,12 @@
     "description": "Specific vintage, antique, and classic car models with their production years",
     "total": 161,
     "examples": [
-      "1985 audi sport quattro s1",
+      "1918 ford model t",
+      "1951 hudson hornet",
+      "1914 dodge model 30",
       "1903 oldsmobile curved dash runabout",
-      "1925 franklin series 11a",
-      "1929 chrysler series 75",
-      "1924 rolls-royce silver ghost",
-      "1935 packard super eight"
+      "1934 duesenberg model jn",
+      "1917 chevrolet model d"
     ]
   },
   "vehicle.famousCar": {
@@ -8009,12 +8023,12 @@
     "description": "Iconic cars and fictional vehicles from popular movies and film franchises",
     "total": 50,
     "examples": [
+      "the black beauty from the green hornet",
+      "mater from cars 2",
+      "the mystery machine from scooby doo",
       "the chitty chitty bang bang car from chitty chitty bang bang",
-      "the batpod from the dark knight",
-      "the jurassic park jeep wrangler from jurassic park",
-      "the ferrari testarossa from miami vice",
-      "the delorean from back to the future",
-      "pursuit special from mad max"
+      "the ford gran torino from starsky & hutch",
+      "the nissan skyline gt-r from 2 fast 2 furious"
     ]
   },
   "vehicle.fastCar": {
@@ -8023,12 +8037,12 @@
     "description": "Specific models of high-performance sports cars, supercars, and luxury vehicles",
     "total": 98,
     "examples": [
-      "koenigsegg ccxr trevita",
-      "aston martin valhalla",
-      "aston martin one-77",
-      "hennessey venom gt",
-      "audi tt rs",
-      "pininfarina battista"
+      "koenigsegg cc850",
+      "mclaren 720s",
+      "dodge challenger srt demon",
+      "rimac nevera",
+      "porsche carrera gt",
+      "mclaren f1"
     ]
   },
   "vehicle.motorcycle": {
@@ -8037,12 +8051,12 @@
     "description": "Various styles, classes, and specialized types of motorcycles and motorbikes",
     "total": 121,
     "examples": [
-      "sidecar motorcycle",
-      "vintage motorcycle",
-      "muscle cruiser",
-      "neo-retro motorcycle",
-      "paramedic motorcycle",
-      "supersport"
+      "dragster",
+      "sport touring bike",
+      "survival bike",
+      "sport bike",
+      "sidecar outfit",
+      "adventure bike"
     ]
   },
   "vehicle.spacecraft": {
@@ -8051,12 +8065,12 @@
     "description": "Sci-fi spacecraft, starships, and specialized futuristic space vehicles",
     "total": 56,
     "examples": [
-      "yacht",
-      "solar sailer",
-      "shuttle",
-      "lander",
-      "starship",
-      "warp ship"
+      "ark ship",
+      "flyby spacecraft",
+      "battleship spacecraft",
+      "mining ship",
+      "gunship",
+      "fusion rocket ship"
     ]
   },
   "vehicle.transport": {
@@ -8065,12 +8079,12 @@
     "description": "Vehicles, aircraft, vessels, rolling stock, and transport machinery",
     "total": 625,
     "examples": [
+      "pirate ship",
+      "equipage",
+      "military plane",
       "car train",
-      "slip carriage",
-      "hackney",
-      "freight car",
-      "express luxury liner",
-      "jet"
+      "turbo-propeller plane",
+      "pickup truck"
     ]
   },
   "vehicle.type": {
@@ -8079,12 +8093,12 @@
     "description": "Broad categories of land, air, and water transportation vehicles",
     "total": 116,
     "examples": [
-      "tram",
-      "motorcoach",
       "moped",
-      "tractor",
-      "paddleboard",
-      "tank"
+      "dump truck",
+      "cement mixer",
+      "grader",
+      "excavator",
+      "fifth wheel"
     ]
   },
   "vehicle.watercraft": {
@@ -8093,12 +8107,12 @@
     "description": "Various types of boats, ships, and marine vessels",
     "total": 188,
     "examples": [
-      "torpedo boat",
-      "lifeboat",
-      "longboat",
-      "lightship",
-      "pleasure barge",
-      "outrigger canoe"
+      "hospital ship",
+      "pilot boat",
+      "xebec",
+      "rigid-hulled inflatable boat",
+      "container ship",
+      "lugger"
     ]
   },
   "videoGame.action": {
@@ -8107,12 +8121,12 @@
     "description": "In-game character actions, abilities, and mechanics in video games",
     "total": 314,
     "examples": [
-      "ritual casting",
-      "picking up items",
-      "meditating for mana regeneration",
-      "punching",
-      "prone",
-      "moving"
+      "timing button presses",
+      "utilizing power-ups in strategic ways",
+      "throwing grenades",
+      "stalking",
+      "spawning",
+      "evading falling objects"
     ]
   },
   "videoGame.designer": {
@@ -8121,12 +8135,12 @@
     "description": "Names of prominent real-world video game designers and directors",
     "total": 68,
     "examples": [
-      "gunpei yokoi",
-      "ron gilbert",
-      "tetsuya nomura",
-      "lucas pope",
-      "eiji aonuma",
-      "patrice désilets"
+      "masaya matsuura",
+      "will wright",
+      "atsushi inaba",
+      "amy hennig",
+      "david cage",
+      "tameem antoniades"
     ]
   },
   "videoGame.engine": {
@@ -8135,12 +8149,12 @@
     "description": "Software frameworks and game engines used for developing video games",
     "total": 68,
     "examples": [
-      "rendermorphics",
-      "aurora engine",
-      "godot engine",
-      "mt framework",
-      "renderware studio",
-      "bevy"
+      "phyreengine",
+      "eclipse engine",
+      "construct 3",
+      "panda3d",
+      "renderware graphics",
+      "aurora engine"
     ]
   },
   "videoGame.game": {
@@ -8149,12 +8163,12 @@
     "description": "Titles of popular video game franchises and specific game releases",
     "total": 319,
     "examples": [
-      "forza horizon",
-      "star wars: battlefront",
-      "nhl",
-      "mortal kombat 3",
-      "planescape: torment",
-      "astral chain"
+      "metal gear solid 3: snake eater",
+      "doom eternal",
+      "god of war: ghost of sparta",
+      "firewatch",
+      "candy crush",
+      "dishonored"
     ]
   },
   "videoGame.region": {
@@ -8163,12 +8177,12 @@
     "description": "Fictional environments, biomes, and level themes found in video games",
     "total": 118,
     "examples": [
-      "aquatic kingdom",
-      "steampunk region",
-      "overgrown ruins",
-      "ancient forest",
-      "crystal caverns",
-      "iceberg region"
+      "time kingdom",
+      "mystic kingdom",
+      "ninja region",
+      "ocean kingdom",
+      "marshland region",
+      "celestial kingdom"
     ]
   },
   "word.adjective": {
@@ -8177,12 +8191,12 @@
     "description": "Various descriptive adjectives ranging from anatomical to behavioral",
     "total": 4980,
     "examples": [
-      "narcotic",
-      "binding",
-      "flashy",
-      "crummy",
-      "inexpressible",
-      "inexcusable"
+      "wonder",
+      "prewar",
+      "needy",
+      "penal",
+      "moonlit",
+      "meadow"
     ]
   },
   "word.adverb": {
@@ -8191,12 +8205,12 @@
     "description": "Assorted adverbs modifying actions, states, or qualities",
     "total": 1798,
     "examples": [
-      "mentally",
-      "unreassuringly",
-      "urgently",
-      "willingly",
-      "ultracentrifugally",
-      "uproariously"
+      "spectrally",
+      "effectively",
+      "darned",
+      "altruistically",
+      "backstairs",
+      "insidiously"
     ]
   },
   "word.noun": {
@@ -8205,12 +8219,12 @@
     "description": "A diverse mix of concrete objects, animals, and abstract conceptual nouns",
     "total": 24389,
     "examples": [
-      "papier-mache",
-      "impairment",
-      "beginning",
-      "bayou",
-      "bassoonist",
-      "basics"
+      "swashbuckling",
+      "brewing",
+      "consistency",
+      "gag",
+      "coordinates",
+      "disposal"
     ]
   },
   "word.onomatopoeia": {
@@ -8219,12 +8233,12 @@
     "description": "Sound-imitating words including animal noises, human vocalizations, and impact sounds",
     "total": 159,
     "examples": [
-      "bam",
-      "creak",
-      "baa",
-      "hiss",
-      "caw",
-      "honk"
+      "crackle",
+      "crunch",
+      "sniff",
+      "clink",
+      "scream",
+      "oomph"
     ]
   },
   "word.verb": {
@@ -8233,12 +8247,12 @@
     "description": "Action words and verb forms across various tenses including past and gerunds",
     "total": 9950,
     "examples": [
-      "sneak",
-      "meets",
-      "note",
-      "manufactured",
-      "retiring",
-      "lash"
+      "beguile",
+      "sketches",
+      "reproaches",
+      "neglecting",
+      "lopped",
+      "mop"
     ]
   }
 }
